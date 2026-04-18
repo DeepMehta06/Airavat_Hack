@@ -1,0 +1,299 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme for Healthcare Decision Support System
+  * Material Design 3 - ArogyaSahayak Edition
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 90 12% 97%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 155 55% 27%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 151 91% 21%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 90 8% 85%;
+    --muted-foreground: 0 0% 50%;
+
+    --accent: 17 95% 25%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 71% 46%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --warning: 39 100% 50%;
+    --danger: 0 71% 46%;
+
+    --border: 90 8% 88%;
+    --input: 0 0% 100%;
+    --ring: 155 55% 27%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 90 12% 97%;
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 155 55% 27%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 17 95% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 90 8% 88%;
+    --sidebar-ring: 155 55% 27%;
+  }
+
+  .dark {
+    --background: 155 70% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 155 70% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 155 70% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 155 60% 45%;
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 151 91% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 155 30% 35%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 17 85% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 71% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --warning: 39 100% 50%;
+    --danger: 0 71% 56%;
+
+    --border: 155 30% 25%;
+    --input: 155 70% 12%;
+    --ring: 155 60% 45%;
+
+    --sidebar-background: 155 70% 8%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 155 60% 45%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-accent: 17 85% 50%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 155 30% 25%;
+    --sidebar-ring: 155 60% 45%;
+  }
+}
+
+/* Material Symbols Icon Styling */
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  display: inline-flex;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  -webkit-font-smoothing: antialiased;
+  vertical-align: middle;
+}
+
+/* Responsive icon sizing utility classes */
+.icon-sm .material-symbols-outlined {
+  font-size: 16px;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 16;
+}
+
+.icon-lg .material-symbols-outlined {
+  font-size: 32px;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 32;
+}
+
+.icon-xl .material-symbols-outlined {
+  font-size: 48px;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+}
+
+.leaflet-container {
+  font-family: "Inter", system-ui, sans-serif;
+  z-index: 1;
+}
+
+.leaflet-control-zoom a {
+  border: none;
+  color: #1f6b4a;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.9rem;
+  border: 1px solid #d8e5dd;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.leaflet-popup-tip {
+  box-shadow: none;
+}
+
+.rhim-map-marker-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.rhim-map-marker {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.2);
+}
+
+.rhim-map-marker::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -7px;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+}
+
+.rhim-map-marker--worker {
+  background: #0e7490;
+  border: 2px solid #67e8f9;
+}
+
+.rhim-map-marker--worker::after {
+  border-top: 10px solid #0e7490;
+}
+
+.rhim-map-marker--hospital {
+  background: #1f6b4a;
+  border: 2px solid #cfe8da;
+}
+
+.rhim-map-marker--hospital::after {
+  border-top: 10px solid #1f6b4a;
+}
+
+.rhim-map-marker--selected {
+  background: #9a4a16;
+  border: 2px solid #f7dac4;
+}
+
+.rhim-map-marker--selected::after {
+  border-top: 10px solid #9a4a16;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", "Noto Sans Devanagari", system-ui, sans-serif;
+  }
+
+  :root:lang(hi),
+  :root:lang(mr) {
+    font-family: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+  }
+
+  :lang(hi) :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th),
+  :lang(mr) :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+
+  :lang(hi) :where(button, label, select, input),
+  :lang(mr) :where(button, label, select, input) {
+    min-height: 2.35rem;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-primary text-on-primary rounded-lg font-semibold hover:bg-primary/90 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-secondary text-on-secondary rounded-lg font-semibold hover:bg-secondary/90 transition-colors;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/10 transition-colors;
+  }
+
+  .card-elevated {
+    @apply bg-card rounded-lg shadow-lg border border-border;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 border border-input rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50;
+  }
+
+  .bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto;
+    gap: 1.5rem;
+  }
+  .bento-card {
+    background-color: #ffffff;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+  }
+  .glass-panel {
+    background: rgba(248, 250, 246, 0.8);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+  }
+  .bento-swell:hover {
+    transform: scale(1.01);
+    transition: transform 0.3s ease;
+  }
+  .editorial-shadow {
+    box-shadow: 0 24px 32px -4px rgba(0, 82, 53, 0.06);
+  }
+}

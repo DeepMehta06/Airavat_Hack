@@ -1,0 +1,47 @@
+{
+  "patient_id": "P-004",
+  "age": 57,
+  "gender": "female",
+  "pregnant": false,
+  "symptoms": [
+    "foot ulcer",
+    "fever",
+    "swelling",
+    "pain"
+  ],
+  "duration": "9 days",
+  "vitals": {
+    "bloodPressure": "142/90",
+    "temperature": 100.1,
+    "heartRate": 104,
+    "bloodGlucose": 284,
+    "oxygenSaturation": 96,
+    "weight": 63
+  },
+  "danger_signs": {
+    "bleeding": false,
+    "fever": true,
+    "cough_2weeks": false,
+    "breathlessness": false,
+    "wound_infection": true,
+    "vomiting": false,
+    "dizziness": false
+  },
+  "medical_history": {
+    "diabetes": true,
+    "blood_pressure": true,
+    "tb": false,
+    "recent_surgery": false
+  },
+  "lifestyle": {
+    "smoking": false,
+    "alcohol": false,
+    "pesticide_exposure": false,
+    "cooking_fuel": "LPG"
+  },
+  "accessibility": {
+    "condition_worsening": true,
+    "can_visit_hospital": true
+  },
+  "notes": "Known diabetic patient with worsening non-healing ulcer and surrounding redness."
+}

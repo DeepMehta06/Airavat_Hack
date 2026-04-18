@@ -1,0 +1,9 @@
+[build]
+command = "pnpm build:client"
+publish = "dist/spa"
+
+[[redirects]]
+force = true
+from = "/*"
+status = 200
+to = "/index.html"

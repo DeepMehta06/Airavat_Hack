@@ -1,0 +1,100 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.config/
+
+# Environment variables - NEVER commit real credentials
+.env
+.env.local
+.env.*.local
+.env.example
+
+# Python / Environment
+.venv
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+uploads/
+
+# Python runtime artifacts
+python/__pycache__/
+python/.venv/
+python/sync_packets/
+python/temp.wav
+python/chw_output.txt
+python/patient_profile.json
+python/chw_pending_tasks.json
+python/chw_schedule.json
+python/agent_risk_flags.json
+
+# Reference Projects - DO NOT COMMIT
+Referal_Projects/
+Reference_Projects/
+
+# Data and Images (prevent large local blobs)
+pillar4/data/
+pillar4/sample_images/
+sample_images/
+data/
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# ML outputs and model artifacts
+pillar4/outputs/
+outputs/
+*.pth
+*.pt
+
+# Database files
+pillar4/patient_records.db
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ONNX model cache
+.onnx/
+
+# Required shared artifacts (kept in repo for fresh clones)
+!pillar4/outputs/
+!pillar4/outputs/models/
+!pillar4/outputs/models/best_model.pth
+!pillar5/outputs/
+!pillar5/outputs/best_model.pth
+!pillar5/outputs/splits/
+!pillar5/outputs/splits/train_small.csv
+!pillar5/outputs/splits/val_small.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Git refs artifacts (local tooling)
+refs/

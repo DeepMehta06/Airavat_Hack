@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aarogya Sampark | Patient Profile - Anjali Sharma</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#a8f3c8",
+                        "primary-container": "#1f6b4a",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#cbead6",
+                        "tertiary-fixed": "#ffdbc9",
+                        "surface-bright": "#f8faf6",
+                        "inverse-primary": "#8cd6ad",
+                        "error": "#ba1a1a",
+                        "tertiary": "#753401",
+                        "surface-variant": "#e1e3df",
+                        "on-surface-variant": "#3f4942",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#324c3e",
+                        "secondary": "#496454",
+                        "on-primary-fixed-variant": "#005234",
+                        "on-primary-container": "#9ee9bf",
+                        "on-surface": "#191c1a",
+                        "on-primary-fixed": "#002113",
+                        "tertiary-fixed-dim": "#ffb68c",
+                        "surface-tint": "#1f6b4a",
+                        "surface-container-highest": "#e1e3df",
+                        "surface-dim": "#d8dbd7",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "primary": "#005235",
+                        "on-error": "#ffffff",
+                        "outline": "#6f7972",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#052014",
+                        "on-secondary-container": "#4f6a5a",
+                        "tertiary-container": "#934b19",
+                        "primary-fixed-dim": "#8cd6ad",
+                        "on-tertiary-fixed-variant": "#753401",
+                        "secondary-fixed-dim": "#b0ceba",
+                        "secondary-fixed": "#cbead6",
+                        "outline-variant": "#bfc9c0",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f8faf6",
+                        "surface-container-high": "#e7e9e5",
+                        "on-tertiary-fixed": "#321200",
+                        "inverse-surface": "#2e312f",
+                        "on-tertiary-container": "#ffcfb5",
+                        "surface-container-low": "#f2f4f0",
+                        "inverse-on-surface": "#eff1ed",
+                        "surface-container": "#eceeea",
+                        "surface": "#f8faf6",
+                        "on-background": "#191c1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background flex min-h-screen">
+<!-- SideNavBar (Authority Source: JSON) -->
+<aside class="hidden md:flex flex-col h-screen w-64 sticky top-0 bg-[#f2f4f0] py-8 px-6 transition-transform duration-200 ease-in-out">
+<div class="mb-10">
+<h1 class="text-lg font-bold text-[#005235]">Vitality Care</h1>
+<p class="text-xs text-stone-600 font-medium">Rural Health Initiative</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-stone-600 hover:bg-[#e1e3df] transition-all" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-['Inter'] text-sm leading-relaxed">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#005235] font-bold border-r-4 border-[#005235] bg-[#e1e3df] transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Inter'] text-sm leading-relaxed">Patients</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-stone-600 hover:bg-[#e1e3df] transition-all" href="#">
+<span class="material-symbols-outlined">medical_services</span>
+<span class="font-['Inter'] text-sm leading-relaxed">Programs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-stone-600 hover:bg-[#e1e3df] transition-all" href="#">
+<span class="material-symbols-outlined">library_books</span>
+<span class="font-['Inter'] text-sm leading-relaxed">Resources</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-stone-600 hover:bg-[#e1e3df] transition-all" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-['Inter'] text-sm leading-relaxed">Archive</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-outline-variant/20 space-y-2">
+<button class="w-full bg-primary text-on-primary py-3 px-4 rounded-xl font-semibold text-sm mb-6 active:scale-95 transition-transform">
+                Add New Patient
+            </button>
+<a class="flex items-center gap-3 px-4 py-2 text-stone-600 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="text-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-stone-600 hover:text-error transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-sm">Logout</span>
+</a>
+</div>
+</aside>
+<div class="flex-1 flex flex-col min-w-0">
+<!-- TopNavBar (Authority Source: JSON) -->
+<header class="w-full sticky top-0 z-50 bg-[#f8faf6] flex justify-between items-center px-8 py-4 border-b border-[#f2f4f0]">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold text-[#005235]">Editorial Vitality</span>
+<nav class="hidden lg:flex items-center gap-6 ml-10">
+<a class="text-stone-500 hover:text-[#1F6B4A] transition-colors pb-1" href="#">Overview</a>
+<a class="text-[#005235] border-b-2 border-[#005235] pb-1 font-semibold" href="#">Patients</a>
+<a class="text-stone-500 hover:text-[#1F6B4A] transition-colors pb-1" href="#">Analytics</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-stone-400">search</span>
+<input class="bg-[#f2f4f0] border-none rounded-full pl-10 pr-4 py-2 text-sm focus:ring-2 focus:ring-primary w-64" placeholder="Search patient ID..." type="text"/>
+</div>
+<button class="text-stone-500 hover:text-primary transition-colors p-2">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-stone-500 hover:text-primary transition-colors p-2">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed">
+<img alt="Health worker profile" class="w-full h-full object-cover" data-alt="professional portrait of a female healthcare worker in a modern clinic with a warm and confident expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx4iwQO8iCIgYo65PclJCRhzKi0OG6u0nhma8OJ5tAAF1aYsZko190uCLCFkiOCQPAjAB6pqqW3Lov1j6og0xNKMgvgSN3UnxzNH9TMYfrdf67erCF5sw3hp4NWERQOfkILnPYel4_I68N_5K-4TJ8B-RgSL-uFrgYF5D4XTRyaVw6pf9MxT6FkYoMG-Xu02RG2mOkmYLjmwZ7xJtA39ftzKYQpeRcS_QSdZWgL2j3sNTLr5q80vJw8neQt1xTwcTPGiqBflhd9Kg"/>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="p-8 space-y-8 max-w-7xl mx-auto w-full">
+<!-- Breadcrumb -->
+<nav class="flex items-center gap-2 text-sm text-on-surface-variant mb-4">
+<span class="hover:text-primary cursor-pointer">Patients</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="font-semibold text-primary">Anjali Sharma</span>
+</nav>
+<!-- 1. Patient Hero Section -->
+<section class="relative bg-surface-container-low rounded-xl p-8 overflow-hidden group">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none bg-gradient-to-l from-primary to-transparent"></div>
+<div class="flex flex-col md:flex-row gap-8 items-start relative z-10">
+<div class="relative">
+<div class="w-40 h-40 rounded-xl overflow-hidden shadow-xl">
+<img alt="Anjali Sharma" class="w-full h-full object-cover" data-alt="candid close-up portrait of a woman from rural India with a gentle smile, soft natural lighting in a village setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrOPdxxsdQufkU9chNsbZhYtzrjVQIsl3YvbJatAvAr5xqAmx8JM47Je-LdNt8Nb6t610U2Kq7WyxuF3CuNa7B7ivQ4N0NAovHP92sPswWmnWcaq8Zw3NbF-Z3clE9fbXqA-o0pKXoHs3c3aLtZJDR0fCcvI95iI7hUXPJy7-4N9E5KCgtcWk0HhnOu-axrWRxlZezfEFDfGcpCdZw35Y8Wj3UgkxuYx6XL5-YdkKGMivCw5x6fnCJHiN-eq6DZMr__jRGxgCv128"/>
+</div>
+<span class="absolute -bottom-3 -right-3 bg-tertiary text-on-tertiary px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg">High Risk</span>
+</div>
+<div class="flex-1 space-y-4">
+<div>
+<div class="flex items-center gap-4 flex-wrap">
+<h2 class="text-4xl font-bold tracking-tight text-on-surface">Anjali Sharma</h2>
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-lg text-sm font-mono">PAT-882-102</span>
+</div>
+<div class="flex gap-6 mt-2 text-on-surface-variant font-medium">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">calendar_today</span> 34 Years</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">person</span> Female</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> Pune Region, Maharashtra</span>
+</div>
+</div>
+<div class="flex gap-3 flex-wrap pt-4">
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-semibold flex items-center gap-2 active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined">analytics</span>
+                                Start New Analysis
+                            </button>
+<button class="bg-surface-container-highest text-on-surface px-6 py-2.5 rounded-xl font-semibold flex items-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined">edit</span>
+                                Edit Profile
+                            </button>
+<button class="outline outline-1 outline-outline-variant text-on-surface px-6 py-2.5 rounded-xl font-semibold flex items-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined">download</span>
+                                Export Records
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Clinical Snapshot (Bento Grid) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Maternal Health Card -->
+<div class="bg-tertiary-container rounded-xl p-6 text-on-tertiary-container flex flex-col justify-between h-48 group hover:scale-[1.02] transition-transform cursor-default">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl opacity-80" style="font-variation-settings: 'FILL' 1;">pregnant_woman</span>
+<span class="bg-tertiary text-on-tertiary text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Urgent</span>
+</div>
+<div>
+<p class="text-sm font-medium opacity-90">Maternal Health Risk</p>
+<h3 class="text-3xl font-bold mt-1">High Risk (Level 4)</h3>
+<p class="text-xs mt-2 font-medium">24 Weeks Pregnancy • Checked 2h ago</p>
+</div>
+</div>
+<!-- TB Adherence Card -->
+<div class="bg-secondary-container rounded-xl p-6 text-on-secondary-container flex flex-col justify-between h-48 hover:scale-[1.02] transition-transform cursor-default">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl opacity-80" style="font-variation-settings: 'FILL' 1;">pill</span>
+<span class="bg-primary text-on-primary text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Compliant</span>
+</div>
+<div>
+<p class="text-sm font-medium opacity-90">TB Adherence Rate</p>
+<h3 class="text-3xl font-bold mt-1">95.4%</h3>
+<p class="text-xs mt-2 font-medium">Month 3 of 6 • Active Treatment</p>
+</div>
+</div>
+<!-- Pesticide Exposure Card -->
+<div class="bg-surface-container-high rounded-xl p-6 text-on-surface flex flex-col justify-between h-48 border border-outline-variant/10 hover:scale-[1.02] transition-transform cursor-default">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl text-primary opacity-80" style="font-variation-settings: 'FILL' 1;">agriculture</span>
+<span class="bg-surface-variant text-on-surface-variant text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Low Risk</span>
+</div>
+<div>
+<p class="text-sm font-medium opacity-90 text-on-surface-variant">Pesticide Exposure</p>
+<h3 class="text-3xl font-bold mt-1">Minimal</h3>
+<p class="text-xs mt-2 font-medium text-on-surface-variant">Last Screening: Mar 10, 2024</p>
+</div>
+</div>
+</section>
+<!-- 3. Detailed Data Sections -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Data Tabs Content -->
+<div class="lg:col-span-2 space-y-8">
+<!-- Demographics & Medical -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="flex border-b border-outline-variant/20">
+<button class="px-8 py-4 text-sm font-bold text-primary border-b-2 border-primary">Clinical Details</button>
+<button class="px-8 py-4 text-sm font-medium text-on-surface-variant hover:text-primary transition-colors">Lifestyle &amp; Environment</button>
+<button class="px-8 py-4 text-sm font-medium text-on-surface-variant hover:text-primary transition-colors">Family Records</button>
+</div>
+<div class="p-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
+<!-- Group: Demographics -->
+<div class="space-y-4">
+<h4 class="text-xs font-bold text-primary uppercase tracking-widest mb-4">Contact Information</h4>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-on-surface-variant uppercase font-semibold">Primary Phone</span>
+<span class="text-base font-medium">+91 98230-XXXXX</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-on-surface-variant uppercase font-semibold">Residential Address</span>
+<span class="text-base font-medium">House 42, Vetal Pada, Mulshi Taluka</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-on-surface-variant uppercase font-semibold">Closest Landmark</span>
+<span class="text-base font-medium">Near Village Panchayat Office</span>
+</div>
+</div>
+<!-- Group: Medical History -->
+<div class="space-y-4">
+<h4 class="text-xs font-bold text-primary uppercase tracking-widest mb-4">Medical History</h4>
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/10">
+<span class="font-medium">Diabetes History</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant rounded-full text-xs font-bold">NO</span>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/10">
+<span class="font-medium">Hypertension (BP)</span>
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full text-xs font-bold">YES</span>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/10">
+<span class="font-medium">Thyroid Issues</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant rounded-full text-xs font-bold">NO</span>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/10">
+<span class="font-medium">Accessibility (Hospital)</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold">CAPABLE</span>
+</div>
+</div>
+</div>
+<div class="mt-12 p-6 bg-surface-container-low rounded-xl">
+<h4 class="text-xs font-bold text-primary uppercase tracking-widest mb-4">Lifestyle Factors</h4>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="space-y-1">
+<span class="text-xs text-on-surface-variant">Cooking Fuel</span>
+<p class="font-semibold">LPG &amp; Wood</p>
+</div>
+<div class="space-y-1">
+<span class="text-xs text-on-surface-variant">Smoking Status</span>
+<p class="font-semibold">Non-Smoker</p>
+</div>
+<div class="space-y-1">
+<span class="text-xs text-on-surface-variant">Alcohol Use</span>
+<p class="font-semibold">Occasional</p>
+</div>
+<div class="space-y-1">
+<span class="text-xs text-on-surface-variant">Water Source</span>
+<p class="font-semibold">Community Tap</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. Recent Activity Timeline -->
+<div class="space-y-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm border border-outline-variant/10">
+<h3 class="text-lg font-bold text-on-surface mb-6 flex items-center justify-between">
+                            Recent Activity
+                            <button class="text-primary text-xs font-bold uppercase hover:underline">View All</button>
+</h3>
+<div class="space-y-8 relative before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-surface-container-highest">
+<!-- Timeline Item -->
+<div class="relative pl-8 group">
+<div class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-on-primary">call</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Today, 10:45 AM</span>
+<p class="text-sm font-bold text-on-surface mt-0.5">Voice Consultation Completed</p>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Discussed BP monitoring and scheduled a follow-up visit for next Tuesday.</p>
+</div>
+</div>
+<!-- Timeline Item -->
+<div class="relative pl-8 group">
+<div class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-tertiary flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-on-tertiary">priority_high</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Mar 12, 2024</span>
+<p class="text-sm font-bold text-on-surface mt-0.5">High Risk Flag Triggered</p>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Automated TB screening detected low compliance for week 3 medications.</p>
+</div>
+</div>
+<!-- Timeline Item -->
+<div class="relative pl-8 group">
+<div class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-secondary flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-on-secondary">description</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Mar 10, 2024</span>
+<p class="text-sm font-bold text-on-surface mt-0.5">Maternal Wellness Check</p>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Fetal heartbeat recorded within normal range. Patient advised on nutrition.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Support Card -->
+<div class="bg-primary text-on-primary rounded-xl p-6 relative overflow-hidden group">
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-8xl opacity-10 group-hover:rotate-12 transition-transform duration-500">support_agent</span>
+<h4 class="font-bold text-lg leading-tight">Need Medical Intervention?</h4>
+<p class="text-xs mt-2 opacity-80 leading-relaxed">Quickly connect with the regional supervisor or emergency response team.</p>
+<button class="mt-4 bg-on-primary text-primary px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wide">Contact Unit</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

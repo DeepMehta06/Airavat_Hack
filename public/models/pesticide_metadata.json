@@ -1,0 +1,79 @@
+{
+  "pillar": "pesticide",
+  "model_type": "GradientBoostingClassifier",
+  "n_features": 22,
+  "feature_names": [
+    "age",
+    "sex",
+    "pesticide_type",
+    "exposure_duration_hrs",
+    "quantity_ml",
+    "exposure_route",
+    "ppe_used",
+    "prior_exposure_episodes",
+    "time_to_hospital_hrs",
+    "symptom_onset_hrs",
+    "salivation",
+    "lacrimation",
+    "urination",
+    "defecation",
+    "emesis_vomiting",
+    "miosis_pinpoint_pupils",
+    "muscle_fasciculations",
+    "confusion",
+    "seizures",
+    "nausea",
+    "headache",
+    "heart_rate_abnormal"
+  ],
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "accuracy": 0.8817,
+  "auc_roc": 0.9602,
+  "cv_accuracy_mean": 0.8756,
+  "cv_accuracy_std": 0.01,
+  "training_samples": 4800,
+  "test_samples": 1200,
+  "top_features": [
+    {
+      "feature": "pesticide_type",
+      "importance": 0.1988
+    },
+    {
+      "feature": "symptom_onset_hrs",
+      "importance": 0.1507
+    },
+    {
+      "feature": "seizures",
+      "importance": 0.0838
+    },
+    {
+      "feature": "muscle_fasciculations",
+      "importance": 0.0705
+    },
+    {
+      "feature": "exposure_duration_hrs",
+      "importance": 0.0638
+    },
+    {
+      "feature": "time_to_hospital_hrs",
+      "importance": 0.0599
+    },
+    {
+      "feature": "miosis_pinpoint_pupils",
+      "importance": 0.058
+    },
+    {
+      "feature": "quantity_ml",
+      "importance": 0.0558
+    }
+  ],
+  "class_distribution": {
+    "0": 1118,
+    "1": 3944,
+    "2": 938
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "patient_id": "P-003",
+  "age": 35,
+  "gender": "male",
+  "pregnant": false,
+  "symptoms": [
+    "vomiting",
+    "nausea",
+    "dizziness",
+    "difficulty breathing",
+    "headache"
+  ],
+  "duration": "3 hours",
+  "vitals": {
+    "bloodPressure": "96/62",
+    "temperature": 98.6,
+    "heartRate": 118,
+    "oxygenSaturation": 92,
+    "weight": 61
+  },
+  "danger_signs": {
+    "bleeding": false,
+    "fever": false,
+    "cough_2weeks": false,
+    "breathlessness": true,
+    "wound_infection": false,
+    "vomiting": true,
+    "dizziness": true
+  },
+  "medical_history": {
+    "diabetes": false,
+    "blood_pressure": false,
+    "tb": false,
+    "recent_surgery": false
+  },
+  "lifestyle": {
+    "smoking": false,
+    "alcohol": false,
+    "pesticide_exposure": true,
+    "cooking_fuel": "LPG"
+  },
+  "accessibility": {
+    "condition_worsening": true,
+    "can_visit_hospital": true
+  },
+  "notes": "Symptoms started shortly after crop spraying without mask or gloves."
+}

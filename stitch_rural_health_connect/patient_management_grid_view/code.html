@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Vitality - Patient Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#1f6b4a",
+                    "surface-bright": "#f8faf6",
+                    "on-primary-fixed-variant": "#005234",
+                    "tertiary": "#753401",
+                    "surface-container-highest": "#e1e3df",
+                    "primary-fixed": "#a8f3c8",
+                    "error": "#ba1a1a",
+                    "outline": "#6f7972",
+                    "inverse-on-surface": "#eff1ed",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#eceeea",
+                    "on-tertiary-fixed-variant": "#753401",
+                    "on-tertiary-fixed": "#321200",
+                    "tertiary-container": "#934b19",
+                    "secondary-container": "#cbead6",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e7e9e5",
+                    "primary": "#005235",
+                    "on-primary-fixed": "#002113",
+                    "surface-dim": "#d8dbd7",
+                    "surface-container-low": "#f2f4f0",
+                    "secondary-fixed-dim": "#b0ceba",
+                    "on-secondary-fixed-variant": "#324c3e",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#4f6a5a",
+                    "primary-container": "#1f6b4a",
+                    "on-primary-container": "#9ee9bf",
+                    "inverse-primary": "#8cd6ad",
+                    "outline-variant": "#bfc9c0",
+                    "tertiary-fixed": "#ffdbc9",
+                    "on-background": "#191c1a",
+                    "on-surface": "#191c1a",
+                    "on-secondary-fixed": "#052014",
+                    "secondary-fixed": "#cbead6",
+                    "on-tertiary-container": "#ffcfb5",
+                    "tertiary-fixed-dim": "#ffb68c",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#3f4942",
+                    "primary-fixed-dim": "#8cd6ad",
+                    "on-error": "#ffffff",
+                    "background": "#f8faf6",
+                    "surface-variant": "#e1e3df",
+                    "secondary": "#496454",
+                    "inverse-surface": "#2e312f",
+                    "surface": "#f8faf6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- Top Navigation Shell (Responsive Pivot) -->
+<header class="bg-[#f8faf6]/80 dark:bg-[#002115]/80 backdrop-blur-xl sticky top-0 z-50 w-full hidden md:block">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-[1440px] mx-auto">
+<div class="text-xl font-bold tracking-tight text-[#005235] dark:text-[#91d2af]">Editorial Vitality</div>
+<nav class="flex gap-8">
+<a class="text-[#5c6158] dark:text-[#c1c9bc] hover:text-[#005235] transition-colors duration-200" href="#">Dashboard</a>
+<a class="text-[#5c6158] dark:text-[#c1c9bc] hover:text-[#005235] transition-colors duration-200" href="#">Analytics</a>
+<a class="text-[#005235] dark:text-[#91d2af] font-semibold border-b-2 border-[#005235] dark:border-[#91d2af] pb-1" href="#">Patients</a>
+<a class="text-[#5c6158] dark:text-[#c1c9bc] hover:text-[#005235] transition-colors duration-200" href="#">Community</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#5c6158]" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined text-[#5c6158]" data-icon="settings">settings</span>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant/20">
+<img alt="Medical Practitioner Profile" class="w-full h-full object-cover" data-alt="Professional headshot of a female doctor with a warm, confident expression in a bright clinical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPe6R7SFBJBFoydMuDnAQ-bS3stzCGs55RmwCjXbY_sQmmLYLtCPY5PDpWrwGJtqj7l-gRvNHsCrtWPxI1Ixda0t9Pn6QQzhEkpzEaZNsb-xK6tWEDj1AAbUrpugnoB3MOzE-f0OiXBUY-_GcDlDhAtoNZ_eM6ncKIBO07jHLwRDsTaB0pe1xg-L3G7CNw7NzJI-dB29Jx2zk_wbXGaJBLnOf_-efevxs9b5BUDakT_YKW8CqmZVZeim0kCN2GmqPKFW9gxvD5QcY"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Side Navigation Shell (Desktop) -->
+<aside class="hidden lg:flex flex-col h-screen w-64 fixed left-0 top-0 bg-[#f2f4f0] dark:bg-[#1a1c18] py-8 z-40">
+<div class="px-8 mb-12">
+<h1 class="text-lg font-bold text-[#005235] dark:text-[#91d2af]">Vitality Care</h1>
+<p class="text-xs text-on-surface-variant">Primary Health Center</p>
+</div>
+<nav class="flex flex-col flex-grow">
+<a class="text-[#5c6158] px-8 py-3 flex items-center gap-3 hover:bg-[#ffffff]/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span> Overview
+            </a>
+<a class="bg-[#ffffff] dark:bg-[#2d312c] text-[#005235] dark:text-[#91d2af] rounded-l-full ml-4 pl-4 py-3 font-semibold flex items-center gap-3 translate-x-1 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="folder_shared">folder_shared</span> Records
+            </a>
+<a class="text-[#5c6158] px-8 py-3 flex items-center gap-3 hover:bg-[#ffffff]/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="event">event</span> Schedules
+            </a>
+<a class="text-[#5c6158] px-8 py-3 flex items-center gap-3 hover:bg-[#ffffff]/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span> Reports
+            </a>
+<a class="text-[#5c6158] px-8 py-3 flex items-center gap-3 hover:bg-[#ffffff]/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="forum">forum</span> Messages
+            </a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full bg-primary text-on-primary rounded-xl py-4 font-semibold shadow-md flex items-center justify-center gap-2 transition-all hover:opacity-90">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span> Add New Patient
+            </button>
+</div>
+</aside>
+<main class="lg:ml-64 min-h-screen">
+<div class="max-w-7xl mx-auto px-6 py-8">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div class="space-y-1">
+<h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary">My Patients</h2>
+<p class="text-on-surface-variant max-w-md">Comprehensive view of community health records and patient wellness journeys.</p>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-semibold shadow-lg shadow-primary/10 flex items-center gap-2 hover:scale-[0.98] transition-all">
+<span class="material-symbols-outlined" data-icon="person_add">person_add</span> Add Patient
+                </button>
+</div>
+<!-- Search & Filter Bar -->
+<div class="bg-surface-container-low rounded-xl p-3 mb-10 flex flex-col sm:flex-row gap-4 items-center">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container-lowest border-none rounded-lg focus:ring-2 focus:ring-primary/20 text-sm" placeholder="Search by name, ID, or facility..." type="text"/>
+</div>
+<button class="w-full sm:w-auto flex items-center justify-center gap-2 bg-surface-container-highest px-6 py-3 rounded-lg text-on-surface-variant font-medium whitespace-nowrap hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span> Filters
+                </button>
+</div>
+<!-- Patient Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Patient Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 transition-all hover:translate-y-[-4px] group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/10">
+<img alt="Patient Portrait" class="w-full h-full object-cover" data-alt="Portrait of an elderly Indian woman in a colorful sari with a warm, gentle smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK1roK1esgXW6nazlEc-7_0TuZB-t2uEKUNasCN6nLgaaoNSJ9H3CWR_-DUyysycbYT1Y3nIW6xTLiK-SnN0Vq_b23MsVge-oXCWbab9XSS3tGJ3oLqkG-YxbkrRWMQduwHWOj3s0Inyr-HmN1tK-TBLC0TB4NQVWFJyuuEO84bb_f-NYhq5_SlyGNmQR8xEIHcWOaT_VCs57UPFvRJh_XPx38zVOIHYOtleCzYqaPH1FX6BIkz2c9IoJal2WW-KFE2Gk2HHGF5t0"/>
+</div>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined text-outline" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-bold text-on-surface group-hover:text-primary transition-colors">Anjali Sharma</h3>
+<p class="text-xs font-mono text-outline uppercase tracking-wider mb-2">ID: PAT-882-102</p>
+<div class="flex gap-4 text-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="cake">cake</span> 62 yrs</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="wc">wc</span> Female</span>
+</div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="medical_services">medical_services</span>
+<span class="text-on-surface">District Health Center B</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="location_on">location_on</span>
+<span class="text-on-surface">Pune Region</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="call">call</span>
+<span class="text-on-surface">+91 98234 56789</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] font-bold rounded-full uppercase tracking-tighter">Maternal (3)</span>
+<span class="px-3 py-1 bg-tertiary-container/10 text-tertiary-container text-[10px] font-bold rounded-full uppercase tracking-tighter">TB (1)</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Pesticide (2)</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex items-center justify-between text-[11px] text-outline font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="history">history</span>
+                            Last Check: 2 hours ago
+                        </div>
+<span class="text-primary font-bold">ACTIVE</span>
+</div>
+</div>
+<!-- Patient Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 transition-all hover:translate-y-[-4px] group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/10">
+<img alt="Patient Portrait" class="w-full h-full object-cover" data-alt="Portrait of a middle-aged Indian farmer in a white turban with weather-beaten, dignified features" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0TDXKE2HEWfBWrFL-6UWyUywgzAPf88Iu_ieyOMhyRMy2vXa94ykQQUtHdFkNyGIQMoWWVYKO0mQ6Czgk926RLbmEcAWAROHowDqeLMMV2VenIszGPZaeR0f4pj9gASuHkENGIsJI1RspKNIufD1XNZWZYBZvMQgLArWk3S5yrYj7GERSyd1hUeDx36ARZACK_rZMLXiH5v5N8F0mgmYk3NTmdX3ywKssxSwJk4Y15lznG3GM40POBNiSkT_ShtydkxVUdY22DoA"/>
+</div>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined text-outline" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-bold text-on-surface group-hover:text-primary transition-colors">Rajesh Kumar</h3>
+<p class="text-xs font-mono text-outline uppercase tracking-wider mb-2">ID: PAT-441-293</p>
+<div class="flex gap-4 text-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="cake">cake</span> 45 yrs</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="wc">wc</span> Male</span>
+</div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="medical_services">medical_services</span>
+<span class="text-on-surface">Rural Clinic West</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="location_on">location_on</span>
+<span class="text-on-surface">Nagpur District</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="call">call</span>
+<span class="text-on-surface">+91 94451 22334</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container text-[10px] font-bold rounded-full uppercase tracking-tighter">Pesticide (2)</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Maternal (0)</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex items-center justify-between text-[11px] text-outline font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="history">history</span>
+                            Last Check: Oct 12, 2023
+                        </div>
+<span class="text-on-surface-variant font-bold">STABLE</span>
+</div>
+</div>
+<!-- Patient Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 transition-all hover:translate-y-[-4px] group border-l-4 border-tertiary">
+<div class="flex justify-between items-start mb-4">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/10">
+<img alt="Patient Portrait" class="w-full h-full object-cover" data-alt="Portrait of a young Indian woman with thoughtful eyes, soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9dNbi1KIqFgw5i7l6WZLbuM5QpC0rYkGfP27cEYymvTSyt6s4fGcSgbWfiq4okqL-gcBjjX4DUpzpfv3TozP8Lm7P_vUpLfvHhBuAFRtRVniUKeF8on8F6b8qp4R-CvaasfXNpSJWc6F8KpFfnNMQhFKnwbKJLISjrjDMkw_M2yKEW1qD-qRHkY9iELQo_h4Mm_vEZ0s7Tk_sLYyyhelHONrZKvThDkus_Uyo5qF1DcHHKYbjhTm_cdboW5uaEygwznk3shkqGtE"/>
+</div>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined text-outline" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-bold text-on-surface group-hover:text-primary transition-colors">Priya Deshmukh</h3>
+<p class="text-xs font-mono text-outline uppercase tracking-wider mb-2">ID: PAT-901-554</p>
+<div class="flex gap-4 text-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="cake">cake</span> 28 yrs</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="wc">wc</span> Female</span>
+</div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="medical_services">medical_services</span>
+<span class="text-on-surface">Community Center East</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="location_on">location_on</span>
+<span class="text-on-surface">Nashik Suburbs</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="call">call</span>
+<span class="text-on-surface">+91 88762 11002</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] font-bold rounded-full uppercase tracking-tighter">Maternal (3)</span>
+<span class="px-3 py-1 bg-tertiary-container/10 text-tertiary-container text-[10px] font-bold rounded-full uppercase tracking-tighter">TB (1)</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex items-center justify-between text-[11px] text-outline font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="history">history</span>
+                            Last Check: 15 mins ago
+                        </div>
+<span class="text-tertiary font-extrabold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="priority_high">priority_high</span> URGENT
+                        </span>
+</div>
+</div>
+<!-- Patient Card 4 (Placeholder styling) -->
+<div class="bg-surface-container-lowest rounded-xl p-6 transition-all hover:translate-y-[-4px] group opacity-90 grayscale-[0.3]">
+<div class="flex justify-between items-start mb-4">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/10">
+<img alt="Patient Portrait" class="w-full h-full object-cover" data-alt="Close up portrait of a young Indian man in a blue shirt looking directly at the camera with a neutral expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzS2Yey30GP8JOQCRUnj9yPvX4TRq5JQmYXkBwmkk-HJ9t-dKHqCtWf6fnsubC2pS5OqxsTWV6Uxjrbgc4LlDiDhCDGOaAIap-I8-pasWyxGl8Oum0ZlROM9kYwoLKZLWRYkEZ529N5ndKwo3wp5dwRLIj947CNWAzwuDfctmI0W-GbfojRQ0P-EEa3YDAbyrYmkN08UblMrbbmDjuy8_fpsZK81hLMi6VWloK7HWhMPljO7u0Xmz_82NGWCQjo4dksJZRTITYcJw"/>
+</div>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined text-outline" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-bold text-on-surface">Sunil Verma</h3>
+<p class="text-xs font-mono text-outline uppercase tracking-wider mb-2">ID: PAT-212-009</p>
+<div class="flex gap-4 text-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="cake">cake</span> 34 yrs</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]" data-icon="wc">wc</span> Male</span>
+</div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="medical_services">medical_services</span>
+<span class="text-on-surface">City General Hospital</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary/60" data-icon="location_on">location_on</span>
+<span class="text-on-surface">Mumbai Metro</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Pesticide (2)</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex items-center justify-between text-[11px] text-outline font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="history">history</span>
+                            Last Check: Oct 10, 2023
+                        </div>
+<span class="text-on-surface-variant font-bold">STABLE</span>
+</div>
+</div>
+<!-- Empty State Card / Add New -->
+<div class="border-2 border-dashed border-outline-variant/30 rounded-xl p-6 flex flex-col items-center justify-center text-center group cursor-pointer hover:border-primary/40 hover:bg-primary/5 transition-all">
+<div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="add_circle">add_circle</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-1">Add New Entry</h4>
+<p class="text-sm text-on-surface-variant px-8">Quickly register a new patient to the regional database.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Nav Shell (Mobile Only) -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-lg z-50">
+<nav class="flex justify-around items-center h-16 px-4">
+<a class="flex flex-col items-center gap-1 text-[#005235]" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-semibold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#5c6158]" href="#">
+<span class="material-symbols-outlined" data-icon="folder_shared">folder_shared</span>
+<span class="text-[10px]">Patients</span>
+</a>
+<div class="relative -top-6">
+<button class="w-14 h-14 bg-primary text-on-primary rounded-full shadow-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-[#5c6158]" href="#">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+<span class="text-[10px]">Schedule</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#5c6158]" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px]">Profile</span>
+</a>
+</nav>
+</footer>
+</body></html>

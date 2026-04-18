@@ -1,0 +1,46 @@
+{
+  "patient_id": "P-001",
+  "age": 29,
+  "gender": "female",
+  "pregnant": true,
+  "symptoms": [
+    "heavy bleeding",
+    "dizziness",
+    "abdominal pain",
+    "weakness"
+  ],
+  "duration": "5 hours",
+  "vitals": {
+    "bloodPressure": "88/56",
+    "temperature": 99.1,
+    "heartRate": 126,
+    "oxygenSaturation": 93,
+    "weight": 54
+  },
+  "danger_signs": {
+    "bleeding": true,
+    "fever": false,
+    "cough_2weeks": false,
+    "breathlessness": true,
+    "wound_infection": false,
+    "vomiting": false,
+    "dizziness": true
+  },
+  "medical_history": {
+    "diabetes": false,
+    "blood_pressure": false,
+    "tb": false,
+    "recent_surgery": false
+  },
+  "lifestyle": {
+    "smoking": false,
+    "alcohol": false,
+    "pesticide_exposure": false,
+    "cooking_fuel": "LPG"
+  },
+  "accessibility": {
+    "condition_worsening": true,
+    "can_visit_hospital": true
+  },
+  "notes": "Third trimester patient with active heavy bleeding and signs of instability."
+}

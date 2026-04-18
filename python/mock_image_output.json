@@ -1,0 +1,17 @@
+{
+  "summary": {
+    "skin": "medium",
+    "wound": "grade_3",
+    "tb": "low risk"
+  },
+  "confidence": {
+    "skin": 0.82,
+    "wound": 0.91
+  },
+  "recommendations": [
+    "Visit clinic within 24 hours",
+    "Clean and dress wound daily",
+    "Escalate case to higher-level care if swelling increases"
+  ],
+  "valid": true
+}

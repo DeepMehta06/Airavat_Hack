@@ -1,0 +1,47 @@
+{
+  "patient_id": "P-002",
+  "age": 41,
+  "gender": "male",
+  "pregnant": false,
+  "symptoms": [
+    "cough",
+    "fever",
+    "night sweats",
+    "weight loss",
+    "weakness"
+  ],
+  "duration": "4 weeks",
+  "vitals": {
+    "bloodPressure": "108/70",
+    "temperature": 100.8,
+    "heartRate": 102,
+    "oxygenSaturation": 95,
+    "weight": 49
+  },
+  "danger_signs": {
+    "bleeding": false,
+    "fever": true,
+    "cough_2weeks": true,
+    "breathlessness": false,
+    "wound_infection": false,
+    "vomiting": false,
+    "dizziness": false
+  },
+  "medical_history": {
+    "diabetes": false,
+    "blood_pressure": false,
+    "tb": true,
+    "recent_surgery": false
+  },
+  "lifestyle": {
+    "smoking": true,
+    "alcohol": false,
+    "pesticide_exposure": false,
+    "cooking_fuel": "wood"
+  },
+  "accessibility": {
+    "condition_worsening": true,
+    "can_visit_hospital": true
+  },
+  "notes": "Previous TB history, chronic cough beyond 2 weeks, reduced appetite and weight loss."
+}

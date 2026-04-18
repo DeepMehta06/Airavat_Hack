@@ -1,0 +1,38 @@
+{
+  "age": 42,
+  "gender": "female",
+  "pregnant": false,
+  "symptoms": [
+    "fever",
+    "foot pain",
+    "redness",
+    "swelling"
+  ],
+  "duration": "4 days",
+  "danger_signs": {
+    "bleeding": false,
+    "fever": true,
+    "cough_2weeks": false,
+    "breathlessness": false,
+    "wound_infection": true,
+    "vomiting": false,
+    "dizziness": false
+  },
+  "medical_history": {
+    "diabetes": true,
+    "blood_pressure": false,
+    "tb": false,
+    "recent_surgery": false
+  },
+  "lifestyle": {
+    "smoking": "no",
+    "alcohol": "no",
+    "pesticide_exposure": "no",
+    "cooking_fuel": "LPG"
+  },
+  "accessibility": {
+    "condition_worsening": "yes",
+    "can_visit_hospital": "yes"
+  },
+  "notes": "Patient reports increasing pain while walking."
+}

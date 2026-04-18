@@ -1,0 +1,46 @@
+{
+  "patient_id": "P-005",
+  "age": 68,
+  "gender": "male",
+  "pregnant": false,
+  "symptoms": [
+    "fever",
+    "cough",
+    "difficulty breathing",
+    "weakness"
+  ],
+  "duration": "3 days",
+  "vitals": {
+    "bloodPressure": "130/84",
+    "temperature": 101.3,
+    "heartRate": 112,
+    "oxygenSaturation": 89,
+    "weight": 58
+  },
+  "danger_signs": {
+    "bleeding": false,
+    "fever": true,
+    "cough_2weeks": false,
+    "breathlessness": true,
+    "wound_infection": false,
+    "vomiting": false,
+    "dizziness": true
+  },
+  "medical_history": {
+    "diabetes": false,
+    "blood_pressure": true,
+    "tb": false,
+    "recent_surgery": false
+  },
+  "lifestyle": {
+    "smoking": true,
+    "alcohol": false,
+    "pesticide_exposure": false,
+    "cooking_fuel": "biomass"
+  },
+  "accessibility": {
+    "condition_worsening": true,
+    "can_visit_hospital": false
+  },
+  "notes": "Elderly patient with low oxygen saturation and progressive breathing difficulty."
+}

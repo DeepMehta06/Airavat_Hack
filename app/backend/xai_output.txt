@@ -1,0 +1,26 @@
+﻿
+============================================================
+PILLAR 8 XAI REPORT: Diabetic Foot Ulcer Protocol (P4)
+============================================================
+CASE: Grade 3 Ulcer | Blur Score: 0.1
+PREDICTION: HIGH | TRUST: 68%
+DECISION: PROCEED
+
+[ CLINICAL EVIDENCE BOARD ]
+python.exe : Traceback (most recent call last):
+At line:1 char:1
++ & "c:\Users\Jardosh\Desktop\Siya\v s code\Airavat\.venv\Scripts\pytho ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\Jardosh\Desktop\Siya\v s code\Airavat\app\backend\simulate_xai.py", line 74, in <module>
+    run_simulation(grade=3, blur=0.1)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jardosh\Desktop\Siya\v s code\Airavat\app\backend\simulate_xai.py", line 58, in run_simulation
+    print(f"  \u2705 CONFIRMING: {', '.join(safety['evidence_for']) if safety['evidence_for'] else 'None'}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jardosh\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>

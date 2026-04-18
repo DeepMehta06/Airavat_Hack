@@ -1,0 +1,22 @@
+Clinical Summary:
+The patient is a 42-year-old female who has been experiencing fever, foot pain, redness, swelling, and wound infection for 4 days. She reports increasing pain while walking.
+
+Primary Concern:
+Wound Infection
+
+Why this is likely:
+The patient's symptoms of redness, swelling, and wound infection suggest an underlying bacterial infection. The presence of a grade 3 wound with medium skin severity further supports this diagnosis.
+
+Risk Level: HIGH
+
+What To Do:
+1. Clean and dress the wound daily as recommended by the image model output.
+2. Encourage the patient to visit a clinic within 24 hours for further evaluation and treatment.
+3. Monitor the patient's condition closely, and escalate the case to higher-level care if the swelling increases.
+
+Watch For:
+- Increasing pain or tenderness in the affected area
+- Worsening wound appearance or symptoms
+
+Refer If:
+- The patient's condition worsens or fails to improve with conservative management

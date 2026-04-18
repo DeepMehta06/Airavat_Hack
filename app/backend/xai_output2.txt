@@ -1,0 +1,67 @@
+﻿
+============================================================
+PILLAR 8 XAI REPORT: Diabetic Foot Ulcer Protocol (P4)
+============================================================
+CASE: Grade 3 Ulcer | Blur Score: 0.1
+PREDICTION: HIGH | TRUST: 68%
+DECISION: PROCEED
+
+[ CLINICAL EVIDENCE BOARD ]
+  [POS] CONFIRMING: High Risk Marker: pus heavy, High Risk Marker: necrosis
+  [NEG] CONFLICTING: None
+
+[ TRANSPARENCY: LOGIC AUDIT TRACE ]
+  -> Initialized assessment for pillar_4_ulcer.
+  -> AI Base Confidence: 95.0%.
+  -> Marker found: pus_heavy
+  -> Marker found: necrosis
+  -> Confidence reduced by 10% due to input quality (blur/noise).
+  -> Confidence reduced by 20% due to stale data.
+  -> Final Decision: PROCEED
+
+[ CHW SUPPORT SUMMARY ]
+  Summary    : The patient was assessed for pillar 4 ulcer. Risk predicted as HIGH.
+  Top Risk   : Primary concern based on: necrosis, pus_heavy.
+  What To Do : 1. Refer to clinic within 24h
+2. Monitor condition.
+============================================================
+
+
+============================================================
+PILLAR 8 XAI REPORT: Diabetic Foot Ulcer Protocol (P4)
+============================================================
+CASE: Grade 2 Ulcer | Blur Score: 0.8
+PREDICTION: LOW | TRUST: 15%
+DECISION: BLOCK_RETAKE
+
+[ CLINICAL EVIDENCE BOARD ]
+  [POS] CONFIRMING: None
+  [NEG] CONFLICTING: None
+
+[ TRANSPARENCY: LOGIC AUDIT TRACE ]
+  -> Initialized assessment for pillar_4_ulcer.
+  -> AI Base Confidence: 95.0%.
+  -> Confidence reduced by 80% due to input quality (blur/noise).
+  -> Confidence reduced by 20% due to stale data.
+  -> Final Decision: BLOCK_RETAKE
+
+[ CHW SUPPORT SUMMARY ]
+  Summary    : The patient was assessed for pillar 4 ulcer. Risk predicted as LOW.
+  Top Risk   : Primary concern based on: deep_ulcer, infection_risk.
+python.exe : Traceback (most recent call last):
+At line:1 char:1
++ & "c:\Users\Jardosh\Desktop\Siya\v s code\Airavat\.venv\Scripts\pytho ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\Jardosh\Desktop\Siya\v s code\Airavat\app\backend\simulate_xai.py", line 77, in <module>
+    run_simulation(grade=2, blur=0.8)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jardosh\Desktop\Siya\v s code\Airavat\app\backend\simulate_xai.py", line 68, in run_simulation
+    print(f"  What To Do : {explanation['what_to_do']}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jardosh\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 15-16: character maps to <undefined>

@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pydantic
+groq
+# shap  # Uncomment later when we actually implement mathematical ML extraction

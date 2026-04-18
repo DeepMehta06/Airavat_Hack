@@ -1,0 +1,761 @@
+image_id,lesion_id,dx,label,class_idx,dx_type,age,sex,localization,path
+ISIC_0028233,HAM_0002392,bkl,Benign Keratosis,4,histo,55.0,male,face,./data/wound/ham100\ISIC_0028233.jpg
+ISIC_0025157,HAM_0004491,bkl,Benign Keratosis,4,histo,45.0,male,face,./data/wound/ham100\ISIC_0025157.jpg
+ISIC_0027901,HAM_0004320,nv,Melanocytic Nevi,1,follow_up,50.0,female,abdomen,./data/wound/ham100\ISIC_0027901.jpg
+ISIC_0027120,HAM_0003444,bcc,Basal Cell Carcinoma,2,histo,80.0,female,lower extremity,./data/wound/ham100\ISIC_0027120.jpg
+ISIC_0026237,HAM_0003299,nv,Melanocytic Nevi,1,histo,25.0,female,foot,./data/wound/ham100\ISIC_0026237.jpg
+ISIC_0028652,HAM_0001575,bcc,Basal Cell Carcinoma,2,histo,65.0,male,face,./data/wound/ham100\ISIC_0028652.jpg
+ISIC_0029212,HAM_0002955,mel,Melanoma,0,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0029212.jpg
+ISIC_0028372,HAM_0006482,akiec,Actinic Keratoses,3,histo,55.0,female,hand,./data/wound/ham100\ISIC_0028372.jpg
+ISIC_0027159,HAM_0004877,vasc,Vascular Lesions,6,histo,85.0,female,upper extremity,./data/wound/ham100\ISIC_0027159.jpg
+ISIC_0028314,HAM_0006434,akiec,Actinic Keratoses,3,histo,60.0,male,lower extremity,./data/wound/ham100\ISIC_0028314.jpg
+ISIC_0027426,HAM_0004381,nv,Melanocytic Nevi,1,follow_up,45.0,female,abdomen,./data/wound/ham100\ISIC_0027426.jpg
+ISIC_0024948,HAM_0004034,akiec,Actinic Keratoses,3,histo,55.0,female,face,./data/wound/ham100\ISIC_0024948.jpg
+ISIC_0027297,HAM_0003186,bcc,Basal Cell Carcinoma,2,histo,70.0,male,face,./data/wound/ham100\ISIC_0027297.jpg
+ISIC_0025223,HAM_0000827,df,Dermatofibroma,5,consensus,60.0,male,upper extremity,./data/wound/ham100\ISIC_0025223.jpg
+ISIC_0025807,HAM_0003771,vasc,Vascular Lesions,6,histo,50.0,female,hand,./data/wound/ham100\ISIC_0025807.jpg
+ISIC_0028719,HAM_0004365,bcc,Basal Cell Carcinoma,2,histo,80.0,male,face,./data/wound/ham100\ISIC_0028719.jpg
+ISIC_0025182,HAM_0006213,akiec,Actinic Keratoses,3,histo,60.0,female,hand,./data/wound/ham100\ISIC_0025182.jpg
+ISIC_0025601,HAM_0001528,bcc,Basal Cell Carcinoma,2,histo,40.0,female,back,./data/wound/ham100\ISIC_0025601.jpg
+ISIC_0027459,HAM_0006999,nv,Melanocytic Nevi,1,follow_up,40.0,male,trunk,./data/wound/ham100\ISIC_0027459.jpg
+ISIC_0026954,HAM_0003194,mel,Melanoma,0,histo,50.0,male,trunk,./data/wound/ham100\ISIC_0026954.jpg
+ISIC_0025434,HAM_0001878,bkl,Benign Keratosis,4,histo,60.0,female,chest,./data/wound/ham100\ISIC_0025434.jpg
+ISIC_0025924,HAM_0006748,vasc,Vascular Lesions,6,consensus,30.0,female,lower extremity,./data/wound/ham100\ISIC_0025924.jpg
+ISIC_0027076,HAM_0000492,mel,Melanoma,0,histo,75.0,male,abdomen,./data/wound/ham100\ISIC_0027076.jpg
+ISIC_0028656,HAM_0002548,bkl,Benign Keratosis,4,histo,50.0,female,lower extremity,./data/wound/ham100\ISIC_0028656.jpg
+ISIC_0026091,HAM_0006572,bcc,Basal Cell Carcinoma,2,histo,75.0,male,back,./data/wound/ham100\ISIC_0026091.jpg
+ISIC_0028035,HAM_0002577,bcc,Basal Cell Carcinoma,2,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0028035.jpg
+ISIC_0028389,HAM_0005335,bkl,Benign Keratosis,4,histo,40.0,male,upper extremity,./data/wound/ham100\ISIC_0028389.jpg
+ISIC_0027008,HAM_0005276,df,Dermatofibroma,5,histo,75.0,male,back,./data/wound/ham100\ISIC_0027008.jpg
+ISIC_0026690,HAM_0000619,mel,Melanoma,0,histo,50.0,male,lower extremity,./data/wound/ham100\ISIC_0026690.jpg
+ISIC_0029279,HAM_0000769,akiec,Actinic Keratoses,3,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0029279.jpg
+ISIC_0028542,HAM_0001573,bcc,Basal Cell Carcinoma,2,histo,45.0,male,chest,./data/wound/ham100\ISIC_0028542.jpg
+ISIC_0026350,HAM_0003039,bcc,Basal Cell Carcinoma,2,histo,30.0,female,back,./data/wound/ham100\ISIC_0026350.jpg
+ISIC_0025142,HAM_0004163,nv,Melanocytic Nevi,1,follow_up,40.0,male,trunk,./data/wound/ham100\ISIC_0025142.jpg
+ISIC_0028519,HAM_0003212,mel,Melanoma,0,histo,80.0,male,back,./data/wound/ham100\ISIC_0028519.jpg
+ISIC_0027149,HAM_0007592,mel,Melanoma,0,histo,80.0,male,upper extremity,./data/wound/ham100\ISIC_0027149.jpg
+ISIC_0027966,HAM_0005417,bcc,Basal Cell Carcinoma,2,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0027966.jpg
+ISIC_0028413,HAM_0005360,nv,Melanocytic Nevi,1,histo,50.0,female,upper extremity,./data/wound/ham100\ISIC_0028413.jpg
+ISIC_0028628,HAM_0001359,bkl,Benign Keratosis,4,histo,75.0,male,lower extremity,./data/wound/ham100\ISIC_0028628.jpg
+ISIC_0027822,HAM_0000059,mel,Melanoma,0,histo,85.0,male,face,./data/wound/ham100\ISIC_0027822.jpg
+ISIC_0026150,HAM_0004607,mel,Melanoma,0,histo,50.0,female,back,./data/wound/ham100\ISIC_0026150.jpg
+ISIC_0027790,HAM_0004943,vasc,Vascular Lesions,6,consensus,50.0,female,face,./data/wound/ham100\ISIC_0027790.jpg
+ISIC_0028701,HAM_0006128,bkl,Benign Keratosis,4,histo,55.0,female,lower extremity,./data/wound/ham100\ISIC_0028701.jpg
+ISIC_0025509,HAM_0002269,bcc,Basal Cell Carcinoma,2,histo,55.0,male,back,./data/wound/ham100\ISIC_0025509.jpg
+ISIC_0026934,HAM_0002729,nv,Melanocytic Nevi,1,histo,20.0,male,foot,./data/wound/ham100\ISIC_0026934.jpg
+ISIC_0029043,HAM_0005231,akiec,Actinic Keratoses,3,histo,70.0,male,lower extremity,./data/wound/ham100\ISIC_0029043.jpg
+ISIC_0025707,HAM_0006796,vasc,Vascular Lesions,6,consensus,35.0,male,trunk,./data/wound/ham100\ISIC_0025707.jpg
+ISIC_0027713,HAM_0001562,bkl,Benign Keratosis,4,histo,80.0,male,face,./data/wound/ham100\ISIC_0027713.jpg
+ISIC_0024306,HAM_0000550,nv,Melanocytic Nevi,1,follow_up,45.0,male,trunk,./data/wound/ham100\ISIC_0024306.jpg
+ISIC_0029210,HAM_0004060,akiec,Actinic Keratoses,3,histo,40.0,male,face,./data/wound/ham100\ISIC_0029210.jpg
+ISIC_0029089,HAM_0000624,mel,Melanoma,0,histo,70.0,male,back,./data/wound/ham100\ISIC_0029089.jpg
+ISIC_0025879,HAM_0004289,bkl,Benign Keratosis,4,consensus,45.0,female,abdomen,./data/wound/ham100\ISIC_0025879.jpg
+ISIC_0028376,HAM_0004630,bkl,Benign Keratosis,4,histo,85.0,male,face,./data/wound/ham100\ISIC_0028376.jpg
+ISIC_0025466,HAM_0001620,bkl,Benign Keratosis,4,consensus,70.0,male,face,./data/wound/ham100\ISIC_0025466.jpg
+ISIC_0026206,HAM_0000490,akiec,Actinic Keratoses,3,histo,85.0,male,lower extremity,./data/wound/ham100\ISIC_0026206.jpg
+ISIC_0025992,HAM_0005480,akiec,Actinic Keratoses,3,histo,65.0,male,face,./data/wound/ham100\ISIC_0025992.jpg
+ISIC_0027596,HAM_0004007,nv,Melanocytic Nevi,1,histo,35.0,female,lower extremity,./data/wound/ham100\ISIC_0027596.jpg
+ISIC_0029107,HAM_0005616,bkl,Benign Keratosis,4,consensus,80.0,male,face,./data/wound/ham100\ISIC_0029107.jpg
+ISIC_0027269,HAM_0005560,vasc,Vascular Lesions,6,consensus,60.0,female,trunk,./data/wound/ham100\ISIC_0027269.jpg
+ISIC_0027478,HAM_0003593,bcc,Basal Cell Carcinoma,2,histo,40.0,male,back,./data/wound/ham100\ISIC_0027478.jpg
+ISIC_0025463,HAM_0007075,nv,Melanocytic Nevi,1,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0025463.jpg
+ISIC_0026593,HAM_0004970,bcc,Basal Cell Carcinoma,2,histo,85.0,female,face,./data/wound/ham100\ISIC_0026593.jpg
+ISIC_0027734,HAM_0002670,nv,Melanocytic Nevi,1,histo,75.0,male,back,./data/wound/ham100\ISIC_0027734.jpg
+ISIC_0028291,HAM_0006253,mel,Melanoma,0,histo,65.0,male,back,./data/wound/ham100\ISIC_0028291.jpg
+ISIC_0027490,HAM_0007133,nv,Melanocytic Nevi,1,histo,30.0,male,back,./data/wound/ham100\ISIC_0027490.jpg
+ISIC_0025264,HAM_0007623,akiec,Actinic Keratoses,3,histo,75.0,male,back,./data/wound/ham100\ISIC_0025264.jpg
+ISIC_0027513,HAM_0004748,bkl,Benign Keratosis,4,histo,55.0,male,upper extremity,./data/wound/ham100\ISIC_0027513.jpg
+ISIC_0027118,HAM_0001164,df,Dermatofibroma,5,histo,50.0,female,upper extremity,./data/wound/ham100\ISIC_0027118.jpg
+ISIC_0028977,HAM_0006159,bkl,Benign Keratosis,4,consensus,50.0,female,upper extremity,./data/wound/ham100\ISIC_0028977.jpg
+ISIC_0025819,HAM_0002299,bkl,Benign Keratosis,4,histo,75.0,female,face,./data/wound/ham100\ISIC_0025819.jpg
+ISIC_0027778,HAM_0006682,nv,Melanocytic Nevi,1,follow_up,30.0,female,trunk,./data/wound/ham100\ISIC_0027778.jpg
+ISIC_0028490,HAM_0001642,bkl,Benign Keratosis,4,confocal,65.0,male,face,./data/wound/ham100\ISIC_0028490.jpg
+ISIC_0028880,HAM_0004103,df,Dermatofibroma,5,histo,55.0,male,lower extremity,./data/wound/ham100\ISIC_0028880.jpg
+ISIC_0025512,HAM_0001986,mel,Melanoma,0,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0025512.jpg
+ISIC_0027507,HAM_0003601,mel,Melanoma,0,histo,60.0,male,back,./data/wound/ham100\ISIC_0027507.jpg
+ISIC_0027739,HAM_0006325,bkl,Benign Keratosis,4,histo,50.0,male,lower extremity,./data/wound/ham100\ISIC_0027739.jpg
+ISIC_0027125,HAM_0003182,mel,Melanoma,0,histo,85.0,female,trunk,./data/wound/ham100\ISIC_0027125.jpg
+ISIC_0025824,HAM_0001331,bcc,Basal Cell Carcinoma,2,histo,75.0,male,chest,./data/wound/ham100\ISIC_0025824.jpg
+ISIC_0024740,HAM_0005420,bkl,Benign Keratosis,4,histo,55.0,male,back,./data/wound/ham100\ISIC_0024740.jpg
+ISIC_0025474,HAM_0004271,nv,Melanocytic Nevi,1,follow_up,55.0,female,trunk,./data/wound/ham100\ISIC_0025474.jpg
+ISIC_0028760,HAM_0006088,mel,Melanoma,0,histo,30.0,female,abdomen,./data/wound/ham100\ISIC_0028760.jpg
+ISIC_0028558,HAM_0002646,akiec,Actinic Keratoses,3,histo,75.0,male,face,./data/wound/ham100\ISIC_0028558.jpg
+ISIC_0027546,HAM_0005617,bcc,Basal Cell Carcinoma,2,histo,65.0,male,back,./data/wound/ham100\ISIC_0027546.jpg
+ISIC_0028088,HAM_0001196,nv,Melanocytic Nevi,1,follow_up,70.0,female,lower extremity,./data/wound/ham100\ISIC_0028088.jpg
+ISIC_0024646,HAM_0006252,akiec,Actinic Keratoses,3,histo,70.0,female,face,./data/wound/ham100\ISIC_0024646.jpg
+ISIC_0028707,HAM_0000920,bkl,Benign Keratosis,4,histo,60.0,male,upper extremity,./data/wound/ham100\ISIC_0028707.jpg
+ISIC_0026282,HAM_0005309,bcc,Basal Cell Carcinoma,2,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0026282.jpg
+ISIC_0026967,HAM_0007027,bkl,Benign Keratosis,4,consensus,75.0,female,back,./data/wound/ham100\ISIC_0026967.jpg
+ISIC_0025873,HAM_0006501,vasc,Vascular Lesions,6,consensus,50.0,female,lower extremity,./data/wound/ham100\ISIC_0025873.jpg
+ISIC_0028452,HAM_0001191,nv,Melanocytic Nevi,1,follow_up,50.0,male,abdomen,./data/wound/ham100\ISIC_0028452.jpg
+ISIC_0027487,HAM_0004483,mel,Melanoma,0,histo,35.0,female,lower extremity,./data/wound/ham100\ISIC_0027487.jpg
+ISIC_0027473,HAM_0002959,bcc,Basal Cell Carcinoma,2,histo,65.0,female,face,./data/wound/ham100\ISIC_0027473.jpg
+ISIC_0027164,HAM_0004328,nv,Melanocytic Nevi,1,follow_up,45.0,female,abdomen,./data/wound/ham100\ISIC_0027164.jpg
+ISIC_0028381,HAM_0004522,akiec,Actinic Keratoses,3,histo,55.0,female,neck,./data/wound/ham100\ISIC_0028381.jpg
+ISIC_0025086,HAM_0004050,bkl,Benign Keratosis,4,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0025086.jpg
+ISIC_0024396,HAM_0002450,df,Dermatofibroma,5,consensus,65.0,female,lower extremity,./data/wound/ham100\ISIC_0024396.jpg
+ISIC_0026193,HAM_0006419,nv,Melanocytic Nevi,1,follow_up,55.0,male,abdomen,./data/wound/ham100\ISIC_0026193.jpg
+ISIC_0025411,HAM_0002158,akiec,Actinic Keratoses,3,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0025411.jpg
+ISIC_0029113,HAM_0007233,bkl,Benign Keratosis,4,consensus,55.0,male,abdomen,./data/wound/ham100\ISIC_0029113.jpg
+ISIC_0027708,HAM_0005438,akiec,Actinic Keratoses,3,histo,50.0,female,face,./data/wound/ham100\ISIC_0027708.jpg
+ISIC_0025437,HAM_0007273,nv,Melanocytic Nevi,1,follow_up,40.0,male,abdomen,./data/wound/ham100\ISIC_0025437.jpg
+ISIC_0025366,HAM_0002276,bkl,Benign Keratosis,4,consensus,50.0,female,trunk,./data/wound/ham100\ISIC_0025366.jpg
+ISIC_0026229,HAM_0003445,mel,Melanoma,0,histo,65.0,male,abdomen,./data/wound/ham100\ISIC_0026229.jpg
+ISIC_0029248,HAM_0004756,df,Dermatofibroma,5,histo,55.0,male,lower extremity,./data/wound/ham100\ISIC_0029248.jpg
+ISIC_0028316,HAM_0001296,bcc,Basal Cell Carcinoma,2,histo,60.0,female,lower extremity,./data/wound/ham100\ISIC_0028316.jpg
+ISIC_0024883,HAM_0006541,bkl,Benign Keratosis,4,histo,35.0,female,lower extremity,./data/wound/ham100\ISIC_0024883.jpg
+ISIC_0025083,HAM_0003015,bkl,Benign Keratosis,4,histo,55.0,male,back,./data/wound/ham100\ISIC_0025083.jpg
+ISIC_0028660,HAM_0003674,nv,Melanocytic Nevi,1,follow_up,45.0,male,lower extremity,./data/wound/ham100\ISIC_0028660.jpg
+ISIC_0024552,HAM_0000653,mel,Melanoma,0,histo,60.0,female,lower extremity,./data/wound/ham100\ISIC_0024552.jpg
+ISIC_0028509,HAM_0007249,nv,Melanocytic Nevi,1,histo,65.0,female,back,./data/wound/ham100\ISIC_0028509.jpg
+ISIC_0026296,HAM_0004265,mel,Melanoma,0,histo,45.0,male,unknown,./data/wound/ham100\ISIC_0026296.jpg
+ISIC_0024474,HAM_0002102,nv,Melanocytic Nevi,1,follow_up,65.0,male,trunk,./data/wound/ham100\ISIC_0024474.jpg
+ISIC_0027188,HAM_0006188,df,Dermatofibroma,5,consensus,40.0,male,lower extremity,./data/wound/ham100\ISIC_0027188.jpg
+ISIC_0029289,HAM_0001469,bkl,Benign Keratosis,4,histo,60.0,female,trunk,./data/wound/ham100\ISIC_0029289.jpg
+ISIC_0026167,HAM_0003400,mel,Melanoma,0,histo,50.0,male,face,./data/wound/ham100\ISIC_0026167.jpg
+ISIC_0027385,HAM_0004455,vasc,Vascular Lesions,6,histo,20.0,male,trunk,./data/wound/ham100\ISIC_0027385.jpg
+ISIC_0024843,HAM_0004376,akiec,Actinic Keratoses,3,histo,70.0,female,face,./data/wound/ham100\ISIC_0024843.jpg
+ISIC_0027976,HAM_0004342,bcc,Basal Cell Carcinoma,2,histo,80.0,male,back,./data/wound/ham100\ISIC_0027976.jpg
+ISIC_0024970,HAM_0001815,bkl,Benign Keratosis,4,histo,85.0,male,chest,./data/wound/ham100\ISIC_0024970.jpg
+ISIC_0028067,HAM_0002768,nv,Melanocytic Nevi,1,consensus,60.0,female,abdomen,./data/wound/ham100\ISIC_0028067.jpg
+ISIC_0027793,HAM_0006870,mel,Melanoma,0,histo,35.0,female,neck,./data/wound/ham100\ISIC_0027793.jpg
+ISIC_0028515,HAM_0006463,nv,Melanocytic Nevi,1,follow_up,45.0,female,trunk,./data/wound/ham100\ISIC_0028515.jpg
+ISIC_0027856,HAM_0007118,vasc,Vascular Lesions,6,consensus,45.0,female,trunk,./data/wound/ham100\ISIC_0027856.jpg
+ISIC_0029025,HAM_0004384,akiec,Actinic Keratoses,3,histo,70.0,male,face,./data/wound/ham100\ISIC_0029025.jpg
+ISIC_0028820,HAM_0000931,akiec,Actinic Keratoses,3,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0028820.jpg
+ISIC_0027067,HAM_0004053,mel,Melanoma,0,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0027067.jpg
+ISIC_0026541,HAM_0006974,nv,Melanocytic Nevi,1,histo,45.0,male,abdomen,./data/wound/ham100\ISIC_0026541.jpg
+ISIC_0026625,HAM_0005354,akiec,Actinic Keratoses,3,histo,60.0,male,face,./data/wound/ham100\ISIC_0026625.jpg
+ISIC_0026467,HAM_0001537,vasc,Vascular Lesions,6,consensus,55.0,male,lower extremity,./data/wound/ham100\ISIC_0026467.jpg
+ISIC_0026978,HAM_0004042,bcc,Basal Cell Carcinoma,2,histo,80.0,male,upper extremity,./data/wound/ham100\ISIC_0026978.jpg
+ISIC_0027768,HAM_0005227,nv,Melanocytic Nevi,1,histo,75.0,male,face,./data/wound/ham100\ISIC_0027768.jpg
+ISIC_0028659,HAM_0002070,akiec,Actinic Keratoses,3,histo,70.0,female,upper extremity,./data/wound/ham100\ISIC_0028659.jpg
+ISIC_0028336,HAM_0007260,bkl,Benign Keratosis,4,histo,60.0,male,chest,./data/wound/ham100\ISIC_0028336.jpg
+ISIC_0025194,HAM_0005512,nv,Melanocytic Nevi,1,follow_up,35.0,female,abdomen,./data/wound/ham100\ISIC_0025194.jpg
+ISIC_0027437,HAM_0004125,bkl,Benign Keratosis,4,histo,65.0,female,neck,./data/wound/ham100\ISIC_0027437.jpg
+ISIC_0028095,HAM_0001926,bcc,Basal Cell Carcinoma,2,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0028095.jpg
+ISIC_0029177,HAM_0005918,df,Dermatofibroma,5,consensus,35.0,female,lower extremity,./data/wound/ham100\ISIC_0029177.jpg
+ISIC_0027177,HAM_0005680,nv,Melanocytic Nevi,1,follow_up,25.0,male,trunk,./data/wound/ham100\ISIC_0027177.jpg
+ISIC_0025859,HAM_0002837,nv,Melanocytic Nevi,1,follow_up,50.0,female,back,./data/wound/ham100\ISIC_0025859.jpg
+ISIC_0027171,HAM_0002696,mel,Melanoma,0,histo,45.0,female,foot,./data/wound/ham100\ISIC_0027171.jpg
+ISIC_0025096,HAM_0000182,nv,Melanocytic Nevi,1,histo,60.0,male,neck,./data/wound/ham100\ISIC_0025096.jpg
+ISIC_0028335,HAM_0001219,akiec,Actinic Keratoses,3,histo,60.0,female,lower extremity,./data/wound/ham100\ISIC_0028335.jpg
+ISIC_0028830,HAM_0001312,bkl,Benign Keratosis,4,histo,65.0,male,face,./data/wound/ham100\ISIC_0028830.jpg
+ISIC_0024332,HAM_0002240,bcc,Basal Cell Carcinoma,2,histo,60.0,male,unknown,./data/wound/ham100\ISIC_0024332.jpg
+ISIC_0024454,HAM_0005180,bcc,Basal Cell Carcinoma,2,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0024454.jpg
+ISIC_0027060,HAM_0002471,mel,Melanoma,0,histo,40.0,female,lower extremity,./data/wound/ham100\ISIC_0027060.jpg
+ISIC_0029035,HAM_0006386,bcc,Basal Cell Carcinoma,2,histo,70.0,male,face,./data/wound/ham100\ISIC_0029035.jpg
+ISIC_0029179,HAM_0007300,nv,Melanocytic Nevi,1,histo,45.0,male,abdomen,./data/wound/ham100\ISIC_0029179.jpg
+ISIC_0025975,HAM_0005835,bcc,Basal Cell Carcinoma,2,histo,40.0,male,back,./data/wound/ham100\ISIC_0025975.jpg
+ISIC_0025089,HAM_0002705,akiec,Actinic Keratoses,3,histo,65.0,male,scalp,./data/wound/ham100\ISIC_0025089.jpg
+ISIC_0027721,HAM_0004364,mel,Melanoma,0,histo,75.0,male,face,./data/wound/ham100\ISIC_0027721.jpg
+ISIC_0029068,HAM_0002761,bkl,Benign Keratosis,4,histo,60.0,male,face,./data/wound/ham100\ISIC_0029068.jpg
+ISIC_0024709,HAM_0004832,bkl,Benign Keratosis,4,histo,65.0,female,hand,./data/wound/ham100\ISIC_0024709.jpg
+ISIC_0024867,HAM_0007568,vasc,Vascular Lesions,6,consensus,75.0,male,trunk,./data/wound/ham100\ISIC_0024867.jpg
+ISIC_0026441,HAM_0005993,bkl,Benign Keratosis,4,consensus,80.0,male,lower extremity,./data/wound/ham100\ISIC_0026441.jpg
+ISIC_0024940,HAM_0002375,mel,Melanoma,0,histo,80.0,male,neck,./data/wound/ham100\ISIC_0024940.jpg
+ISIC_0027129,HAM_0007545,nv,Melanocytic Nevi,1,histo,35.0,female,trunk,./data/wound/ham100\ISIC_0027129.jpg
+ISIC_0026477,HAM_0006563,bkl,Benign Keratosis,4,histo,50.0,female,lower extremity,./data/wound/ham100\ISIC_0026477.jpg
+ISIC_0028517,HAM_0006220,akiec,Actinic Keratoses,3,histo,60.0,male,upper extremity,./data/wound/ham100\ISIC_0028517.jpg
+ISIC_0029170,HAM_0001814,mel,Melanoma,0,histo,65.0,female,foot,./data/wound/ham100\ISIC_0029170.jpg
+ISIC_0025396,HAM_0000019,nv,Melanocytic Nevi,1,histo,50.0,female,back,./data/wound/ham100\ISIC_0025396.jpg
+ISIC_0027210,HAM_0006748,vasc,Vascular Lesions,6,consensus,30.0,female,lower extremity,./data/wound/ham100\ISIC_0027210.jpg
+ISIC_0025695,HAM_0003667,nv,Melanocytic Nevi,1,histo,10.0,male,chest,./data/wound/ham100\ISIC_0025695.jpg
+ISIC_0027705,HAM_0002618,nv,Melanocytic Nevi,1,follow_up,35.0,female,lower extremity,./data/wound/ham100\ISIC_0027705.jpg
+ISIC_0027489,HAM_0006565,nv,Melanocytic Nevi,1,follow_up,80.0,male,trunk,./data/wound/ham100\ISIC_0027489.jpg
+ISIC_0026664,HAM_0002981,mel,Melanoma,0,histo,65.0,female,back,./data/wound/ham100\ISIC_0026664.jpg
+ISIC_0028418,HAM_0007114,mel,Melanoma,0,histo,45.0,female,face,./data/wound/ham100\ISIC_0028418.jpg
+ISIC_0028878,HAM_0000062,mel,Melanoma,0,histo,55.0,male,back,./data/wound/ham100\ISIC_0028878.jpg
+ISIC_0026420,HAM_0004428,mel,Melanoma,0,histo,80.0,male,upper extremity,./data/wound/ham100\ISIC_0026420.jpg
+ISIC_0028161,HAM_0005150,nv,Melanocytic Nevi,1,follow_up,45.0,female,lower extremity,./data/wound/ham100\ISIC_0028161.jpg
+ISIC_0027327,HAM_0004397,mel,Melanoma,0,histo,55.0,female,neck,./data/wound/ham100\ISIC_0027327.jpg
+ISIC_0025611,HAM_0001953,mel,Melanoma,0,histo,65.0,male,back,./data/wound/ham100\ISIC_0025611.jpg
+ISIC_0027126,HAM_0004053,mel,Melanoma,0,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0027126.jpg
+ISIC_0025796,HAM_0002830,nv,Melanocytic Nevi,1,follow_up,75.0,male,abdomen,./data/wound/ham100\ISIC_0025796.jpg
+ISIC_0026526,HAM_0005146,bkl,Benign Keratosis,4,histo,60.0,male,face,./data/wound/ham100\ISIC_0026526.jpg
+ISIC_0026471,HAM_0006787,df,Dermatofibroma,5,consensus,60.0,male,lower extremity,./data/wound/ham100\ISIC_0026471.jpg
+ISIC_0026831,HAM_0006387,bcc,Basal Cell Carcinoma,2,histo,70.0,male,face,./data/wound/ham100\ISIC_0026831.jpg
+ISIC_0027962,HAM_0003432,nv,Melanocytic Nevi,1,follow_up,50.0,female,upper extremity,./data/wound/ham100\ISIC_0027962.jpg
+ISIC_0027254,HAM_0003949,akiec,Actinic Keratoses,3,histo,75.0,male,face,./data/wound/ham100\ISIC_0027254.jpg
+ISIC_0028525,HAM_0005722,bkl,Benign Keratosis,4,consensus,75.0,male,face,./data/wound/ham100\ISIC_0028525.jpg
+ISIC_0025358,HAM_0004398,akiec,Actinic Keratoses,3,histo,60.0,female,face,./data/wound/ham100\ISIC_0025358.jpg
+ISIC_0027533,HAM_0001417,bkl,Benign Keratosis,4,histo,55.0,male,face,./data/wound/ham100\ISIC_0027533.jpg
+ISIC_0025338,HAM_0002925,nv,Melanocytic Nevi,1,follow_up,60.0,female,lower extremity,./data/wound/ham100\ISIC_0025338.jpg
+ISIC_0025799,HAM_0004531,bkl,Benign Keratosis,4,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0025799.jpg
+ISIC_0025763,HAM_0007508,nv,Melanocytic Nevi,1,histo,50.0,male,chest,./data/wound/ham100\ISIC_0025763.jpg
+ISIC_0026958,HAM_0001773,bkl,Benign Keratosis,4,histo,40.0,female,face,./data/wound/ham100\ISIC_0026958.jpg
+ISIC_0027663,HAM_0006355,mel,Melanoma,0,histo,40.0,male,back,./data/wound/ham100\ISIC_0027663.jpg
+ISIC_0027074,HAM_0000264,nv,Melanocytic Nevi,1,follow_up,35.0,male,abdomen,./data/wound/ham100\ISIC_0027074.jpg
+ISIC_0029020,HAM_0004873,bcc,Basal Cell Carcinoma,2,histo,50.0,male,back,./data/wound/ham100\ISIC_0029020.jpg
+ISIC_0024771,HAM_0006301,akiec,Actinic Keratoses,3,histo,75.0,male,neck,./data/wound/ham100\ISIC_0024771.jpg
+ISIC_0028038,HAM_0005114,nv,Melanocytic Nevi,1,follow_up,45.0,male,lower extremity,./data/wound/ham100\ISIC_0028038.jpg
+ISIC_0027332,HAM_0003582,bkl,Benign Keratosis,4,consensus,70.0,female,trunk,./data/wound/ham100\ISIC_0027332.jpg
+ISIC_0026456,HAM_0006203,vasc,Vascular Lesions,6,histo,60.0,male,upper extremity,./data/wound/ham100\ISIC_0026456.jpg
+ISIC_0027256,HAM_0004542,vasc,Vascular Lesions,6,consensus,0.0,female,back,./data/wound/ham100\ISIC_0027256.jpg
+ISIC_0024450,HAM_0005505,akiec,Actinic Keratoses,3,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0024450.jpg
+ISIC_0024927,HAM_0002964,nv,Melanocytic Nevi,1,follow_up,40.0,male,lower extremity,./data/wound/ham100\ISIC_0024927.jpg
+ISIC_0028283,HAM_0000655,bcc,Basal Cell Carcinoma,2,histo,70.0,female,neck,./data/wound/ham100\ISIC_0028283.jpg
+ISIC_0027108,HAM_0004922,nv,Melanocytic Nevi,1,follow_up,50.0,male,abdomen,./data/wound/ham100\ISIC_0027108.jpg
+ISIC_0024696,HAM_0001082,bkl,Benign Keratosis,4,histo,75.0,male,upper extremity,./data/wound/ham100\ISIC_0024696.jpg
+ISIC_0027357,HAM_0004540,nv,Melanocytic Nevi,1,follow_up,50.0,male,back,./data/wound/ham100\ISIC_0027357.jpg
+ISIC_0026393,HAM_0005011,vasc,Vascular Lesions,6,consensus,80.0,male,trunk,./data/wound/ham100\ISIC_0026393.jpg
+ISIC_0028467,HAM_0004676,mel,Melanoma,0,histo,85.0,male,back,./data/wound/ham100\ISIC_0028467.jpg
+ISIC_0026016,HAM_0003789,bkl,Benign Keratosis,4,confocal,55.0,female,face,./data/wound/ham100\ISIC_0026016.jpg
+ISIC_0024763,HAM_0006524,akiec,Actinic Keratoses,3,histo,65.0,male,ear,./data/wound/ham100\ISIC_0024763.jpg
+ISIC_0028264,HAM_0003187,bkl,Benign Keratosis,4,consensus,60.0,male,face,./data/wound/ham100\ISIC_0028264.jpg
+ISIC_0028421,HAM_0000085,nv,Melanocytic Nevi,1,follow_up,45.0,male,lower extremity,./data/wound/ham100\ISIC_0028421.jpg
+ISIC_0025326,HAM_0003000,bkl,Benign Keratosis,4,histo,50.0,female,upper extremity,./data/wound/ham100\ISIC_0025326.jpg
+ISIC_0024910,HAM_0000238,bkl,Benign Keratosis,4,histo,70.0,female,face,./data/wound/ham100\ISIC_0024910.jpg
+ISIC_0029060,HAM_0005075,bkl,Benign Keratosis,4,histo,80.0,male,upper extremity,./data/wound/ham100\ISIC_0029060.jpg
+ISIC_0027893,HAM_0000237,bkl,Benign Keratosis,4,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0027893.jpg
+ISIC_0029227,HAM_0007219,bkl,Benign Keratosis,4,consensus,70.0,male,hand,./data/wound/ham100\ISIC_0029227.jpg
+ISIC_0029075,HAM_0006225,nv,Melanocytic Nevi,1,histo,45.0,female,abdomen,./data/wound/ham100\ISIC_0029075.jpg
+ISIC_0024715,HAM_0003815,nv,Melanocytic Nevi,1,consensus,40.0,male,unknown,./data/wound/ham100\ISIC_0024715.jpg
+ISIC_0024617,HAM_0003035,nv,Melanocytic Nevi,1,consensus,10.0,female,upper extremity,./data/wound/ham100\ISIC_0024617.jpg
+ISIC_0026955,HAM_0003569,bkl,Benign Keratosis,4,histo,75.0,male,unknown,./data/wound/ham100\ISIC_0026955.jpg
+ISIC_0026349,HAM_0003829,vasc,Vascular Lesions,6,consensus,60.0,female,trunk,./data/wound/ham100\ISIC_0026349.jpg
+ISIC_0024539,HAM_0002551,akiec,Actinic Keratoses,3,histo,70.0,male,face,./data/wound/ham100\ISIC_0024539.jpg
+ISIC_0028899,HAM_0000863,mel,Melanoma,0,histo,70.0,male,back,./data/wound/ham100\ISIC_0028899.jpg
+ISIC_0024432,HAM_0002083,bcc,Basal Cell Carcinoma,2,histo,65.0,male,face,./data/wound/ham100\ISIC_0024432.jpg
+ISIC_0025312,HAM_0005610,bkl,Benign Keratosis,4,confocal,65.0,female,face,./data/wound/ham100\ISIC_0025312.jpg
+ISIC_0024370,HAM_0001780,vasc,Vascular Lesions,6,consensus,55.0,male,trunk,./data/wound/ham100\ISIC_0024370.jpg
+ISIC_0027154,HAM_0005415,bkl,Benign Keratosis,4,confocal,80.0,male,face,./data/wound/ham100\ISIC_0027154.jpg
+ISIC_0027892,HAM_0004015,nv,Melanocytic Nevi,1,follow_up,50.0,female,lower extremity,./data/wound/ham100\ISIC_0027892.jpg
+ISIC_0027747,HAM_0005932,bkl,Benign Keratosis,4,consensus,55.0,male,back,./data/wound/ham100\ISIC_0027747.jpg
+ISIC_0027544,HAM_0000998,bcc,Basal Cell Carcinoma,2,histo,20.0,female,face,./data/wound/ham100\ISIC_0027544.jpg
+ISIC_0026235,HAM_0002649,nv,Melanocytic Nevi,1,follow_up,55.0,female,trunk,./data/wound/ham100\ISIC_0026235.jpg
+ISIC_0024318,HAM_0002450,df,Dermatofibroma,5,consensus,65.0,female,lower extremity,./data/wound/ham100\ISIC_0024318.jpg
+ISIC_0024393,HAM_0001432,nv,Melanocytic Nevi,1,follow_up,80.0,male,trunk,./data/wound/ham100\ISIC_0024393.jpg
+ISIC_0025874,HAM_0003689,bkl,Benign Keratosis,4,histo,80.0,male,upper extremity,./data/wound/ham100\ISIC_0025874.jpg
+ISIC_0026668,HAM_0001666,bcc,Basal Cell Carcinoma,2,histo,70.0,female,upper extremity,./data/wound/ham100\ISIC_0026668.jpg
+ISIC_0027135,HAM_0004388,bcc,Basal Cell Carcinoma,2,histo,60.0,male,back,./data/wound/ham100\ISIC_0027135.jpg
+ISIC_0028817,HAM_0003294,nv,Melanocytic Nevi,1,follow_up,60.0,male,abdomen,./data/wound/ham100\ISIC_0028817.jpg
+ISIC_0025715,HAM_0007111,nv,Melanocytic Nevi,1,follow_up,40.0,female,lower extremity,./data/wound/ham100\ISIC_0025715.jpg
+ISIC_0024443,HAM_0002269,bcc,Basal Cell Carcinoma,2,histo,55.0,male,back,./data/wound/ham100\ISIC_0024443.jpg
+ISIC_0028063,HAM_0006560,akiec,Actinic Keratoses,3,histo,50.0,male,face,./data/wound/ham100\ISIC_0028063.jpg
+ISIC_0025412,HAM_0005110,nv,Melanocytic Nevi,1,histo,20.0,female,back,./data/wound/ham100\ISIC_0025412.jpg
+ISIC_0024767,HAM_0003212,mel,Melanoma,0,histo,80.0,male,back,./data/wound/ham100\ISIC_0024767.jpg
+ISIC_0028548,HAM_0000133,mel,Melanoma,0,histo,60.0,female,back,./data/wound/ham100\ISIC_0028548.jpg
+ISIC_0028087,HAM_0002981,mel,Melanoma,0,histo,65.0,female,back,./data/wound/ham100\ISIC_0028087.jpg
+ISIC_0026411,HAM_0004846,akiec,Actinic Keratoses,3,histo,70.0,female,hand,./data/wound/ham100\ISIC_0026411.jpg
+ISIC_0027294,HAM_0001520,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0027294.jpg
+ISIC_0024806,HAM_0000373,mel,Melanoma,0,histo,70.0,female,back,./data/wound/ham100\ISIC_0024806.jpg
+ISIC_0026178,HAM_0007349,akiec,Actinic Keratoses,3,histo,60.0,male,back,./data/wound/ham100\ISIC_0026178.jpg
+ISIC_0024952,HAM_0007488,mel,Melanoma,0,histo,60.0,male,back,./data/wound/ham100\ISIC_0024952.jpg
+ISIC_0028814,HAM_0005375,bcc,Basal Cell Carcinoma,2,histo,70.0,male,neck,./data/wound/ham100\ISIC_0028814.jpg
+ISIC_0025573,HAM_0004936,mel,Melanoma,0,histo,80.0,male,chest,./data/wound/ham100\ISIC_0025573.jpg
+ISIC_0026362,HAM_0005301,akiec,Actinic Keratoses,3,histo,60.0,female,upper extremity,./data/wound/ham100\ISIC_0026362.jpg
+ISIC_0025906,HAM_0007179,bkl,Benign Keratosis,4,histo,0.0,female,back,./data/wound/ham100\ISIC_0025906.jpg
+ISIC_0024679,HAM_0000593,mel,Melanoma,0,histo,50.0,male,back,./data/wound/ham100\ISIC_0024679.jpg
+ISIC_0024865,HAM_0001734,mel,Melanoma,0,histo,55.0,male,upper extremity,./data/wound/ham100\ISIC_0024865.jpg
+ISIC_0026468,HAM_0001023,akiec,Actinic Keratoses,3,histo,50.0,male,hand,./data/wound/ham100\ISIC_0026468.jpg
+ISIC_0027767,HAM_0003934,akiec,Actinic Keratoses,3,histo,85.0,male,back,./data/wound/ham100\ISIC_0027767.jpg
+ISIC_0027832,HAM_0003509,mel,Melanoma,0,histo,75.0,male,lower extremity,./data/wound/ham100\ISIC_0027832.jpg
+ISIC_0027090,HAM_0001018,bcc,Basal Cell Carcinoma,2,histo,60.0,male,chest,./data/wound/ham100\ISIC_0027090.jpg
+ISIC_0029092,HAM_0004427,mel,Melanoma,0,histo,65.0,female,upper extremity,./data/wound/ham100\ISIC_0029092.jpg
+ISIC_0027142,HAM_0004322,bkl,Benign Keratosis,4,consensus,55.0,male,trunk,./data/wound/ham100\ISIC_0027142.jpg
+ISIC_0029146,HAM_0002079,mel,Melanoma,0,histo,65.0,male,face,./data/wound/ham100\ISIC_0029146.jpg
+ISIC_0024632,HAM_0001666,bcc,Basal Cell Carcinoma,2,histo,70.0,female,upper extremity,./data/wound/ham100\ISIC_0024632.jpg
+ISIC_0024409,HAM_0000835,bkl,Benign Keratosis,4,confocal,55.0,female,face,./data/wound/ham100\ISIC_0024409.jpg
+ISIC_0025128,HAM_0006899,mel,Melanoma,0,histo,80.0,female,lower extremity,./data/wound/ham100\ISIC_0025128.jpg
+ISIC_0028543,HAM_0004669,mel,Melanoma,0,histo,55.0,female,upper extremity,./data/wound/ham100\ISIC_0028543.jpg
+ISIC_0027672,HAM_0007614,vasc,Vascular Lesions,6,histo,55.0,female,face,./data/wound/ham100\ISIC_0027672.jpg
+ISIC_0025854,HAM_0000360,nv,Melanocytic Nevi,1,follow_up,35.0,male,lower extremity,./data/wound/ham100\ISIC_0025854.jpg
+ISIC_0024547,HAM_0005790,bkl,Benign Keratosis,4,histo,65.0,male,back,./data/wound/ham100\ISIC_0024547.jpg
+ISIC_0028104,HAM_0002424,bkl,Benign Keratosis,4,histo,65.0,male,back,./data/wound/ham100\ISIC_0028104.jpg
+ISIC_0025008,HAM_0002349,nv,Melanocytic Nevi,1,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0025008.jpg
+ISIC_0025042,HAM_0004610,nv,Melanocytic Nevi,1,follow_up,45.0,male,trunk,./data/wound/ham100\ISIC_0025042.jpg
+ISIC_0028406,HAM_0005215,vasc,Vascular Lesions,6,consensus,80.0,male,abdomen,./data/wound/ham100\ISIC_0028406.jpg
+ISIC_0025682,HAM_0004812,nv,Melanocytic Nevi,1,follow_up,35.0,female,trunk,./data/wound/ham100\ISIC_0025682.jpg
+ISIC_0024890,HAM_0007439,bkl,Benign Keratosis,4,histo,60.0,female,upper extremity,./data/wound/ham100\ISIC_0024890.jpg
+ISIC_0026431,HAM_0003730,nv,Melanocytic Nevi,1,follow_up,45.0,male,lower extremity,./data/wound/ham100\ISIC_0026431.jpg
+ISIC_0027023,HAM_0000746,bkl,Benign Keratosis,4,histo,60.0,male,face,./data/wound/ham100\ISIC_0027023.jpg
+ISIC_0024472,HAM_0001654,bcc,Basal Cell Carcinoma,2,histo,85.0,male,lower extremity,./data/wound/ham100\ISIC_0024472.jpg
+ISIC_0028188,HAM_0004877,vasc,Vascular Lesions,6,histo,85.0,female,upper extremity,./data/wound/ham100\ISIC_0028188.jpg
+ISIC_0024372,HAM_0005389,akiec,Actinic Keratoses,3,histo,70.0,male,lower extremity,./data/wound/ham100\ISIC_0024372.jpg
+ISIC_0024782,HAM_0004004,bkl,Benign Keratosis,4,consensus,65.0,female,chest,./data/wound/ham100\ISIC_0024782.jpg
+ISIC_0026979,HAM_0002060,nv,Melanocytic Nevi,1,histo,15.0,female,back,./data/wound/ham100\ISIC_0026979.jpg
+ISIC_0027684,HAM_0003692,nv,Melanocytic Nevi,1,histo,45.0,female,back,./data/wound/ham100\ISIC_0027684.jpg
+ISIC_0024621,HAM_0000314,nv,Melanocytic Nevi,1,follow_up,70.0,male,abdomen,./data/wound/ham100\ISIC_0024621.jpg
+ISIC_0027673,HAM_0002430,mel,Melanoma,0,histo,70.0,female,upper extremity,./data/wound/ham100\ISIC_0027673.jpg
+ISIC_0024923,HAM_0001004,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0024923.jpg
+ISIC_0024913,HAM_0001495,akiec,Actinic Keratoses,3,histo,85.0,male,back,./data/wound/ham100\ISIC_0024913.jpg
+ISIC_0028113,HAM_0003846,bcc,Basal Cell Carcinoma,2,histo,80.0,male,back,./data/wound/ham100\ISIC_0028113.jpg
+ISIC_0028033,HAM_0005789,mel,Melanoma,0,histo,55.0,male,chest,./data/wound/ham100\ISIC_0028033.jpg
+ISIC_0028155,HAM_0000781,bcc,Basal Cell Carcinoma,2,histo,50.0,male,back,./data/wound/ham100\ISIC_0028155.jpg
+ISIC_0027998,HAM_0005947,bcc,Basal Cell Carcinoma,2,histo,65.0,female,upper extremity,./data/wound/ham100\ISIC_0027998.jpg
+ISIC_0024481,HAM_0003315,mel,Melanoma,0,histo,50.0,female,trunk,./data/wound/ham100\ISIC_0024481.jpg
+ISIC_0028964,HAM_0000092,bcc,Basal Cell Carcinoma,2,histo,45.0,male,back,./data/wound/ham100\ISIC_0028964.jpg
+ISIC_0024885,HAM_0005243,bcc,Basal Cell Carcinoma,2,histo,50.0,female,back,./data/wound/ham100\ISIC_0024885.jpg
+ISIC_0025018,HAM_0004265,mel,Melanoma,0,histo,45.0,male,unknown,./data/wound/ham100\ISIC_0025018.jpg
+ISIC_0025838,HAM_0001362,bkl,Benign Keratosis,4,histo,75.0,male,chest,./data/wound/ham100\ISIC_0025838.jpg
+ISIC_0027937,HAM_0006280,vasc,Vascular Lesions,6,consensus,70.0,male,trunk,./data/wound/ham100\ISIC_0027937.jpg
+ISIC_0025381,HAM_0002324,nv,Melanocytic Nevi,1,histo,40.0,male,foot,./data/wound/ham100\ISIC_0025381.jpg
+ISIC_0025584,HAM_0000791,bcc,Basal Cell Carcinoma,2,histo,80.0,male,scalp,./data/wound/ham100\ISIC_0025584.jpg
+ISIC_0025891,HAM_0001600,mel,Melanoma,0,histo,65.0,female,lower extremity,./data/wound/ham100\ISIC_0025891.jpg
+ISIC_0028970,HAM_0001435,bkl,Benign Keratosis,4,histo,65.0,female,hand,./data/wound/ham100\ISIC_0028970.jpg
+ISIC_0026790,HAM_0005779,bkl,Benign Keratosis,4,consensus,55.0,male,back,./data/wound/ham100\ISIC_0026790.jpg
+ISIC_0027759,HAM_0003198,bcc,Basal Cell Carcinoma,2,histo,60.0,female,back,./data/wound/ham100\ISIC_0027759.jpg
+ISIC_0024705,HAM_0007355,bkl,Benign Keratosis,4,confocal,45.0,female,face,./data/wound/ham100\ISIC_0024705.jpg
+ISIC_0026644,HAM_0004259,bkl,Benign Keratosis,4,histo,60.0,female,neck,./data/wound/ham100\ISIC_0026644.jpg
+ISIC_0028681,HAM_0004309,bkl,Benign Keratosis,4,consensus,70.0,female,trunk,./data/wound/ham100\ISIC_0028681.jpg
+ISIC_0027876,HAM_0004960,df,Dermatofibroma,5,histo,65.0,female,lower extremity,./data/wound/ham100\ISIC_0027876.jpg
+ISIC_0024666,HAM_0005435,bcc,Basal Cell Carcinoma,2,histo,65.0,male,back,./data/wound/ham100\ISIC_0024666.jpg
+ISIC_0026484,HAM_0002608,nv,Melanocytic Nevi,1,follow_up,40.0,female,foot,./data/wound/ham100\ISIC_0026484.jpg
+ISIC_0025663,HAM_0006171,mel,Melanoma,0,histo,75.0,female,upper extremity,./data/wound/ham100\ISIC_0025663.jpg
+ISIC_0026630,HAM_0001682,nv,Melanocytic Nevi,1,follow_up,50.0,male,trunk,./data/wound/ham100\ISIC_0026630.jpg
+ISIC_0027442,HAM_0002375,mel,Melanoma,0,histo,80.0,male,neck,./data/wound/ham100\ISIC_0027442.jpg
+ISIC_0026194,HAM_0003910,akiec,Actinic Keratoses,3,histo,30.0,male,face,./data/wound/ham100\ISIC_0026194.jpg
+ISIC_0026152,HAM_0000549,akiec,Actinic Keratoses,3,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0026152.jpg
+ISIC_0026629,HAM_0004065,df,Dermatofibroma,5,consensus,65.0,female,lower extremity,./data/wound/ham100\ISIC_0026629.jpg
+ISIC_0025465,HAM_0003996,bkl,Benign Keratosis,4,confocal,80.0,female,face,./data/wound/ham100\ISIC_0025465.jpg
+ISIC_0026575,HAM_0006875,akiec,Actinic Keratoses,3,histo,80.0,male,face,./data/wound/ham100\ISIC_0026575.jpg
+ISIC_0026258,HAM_0000534,mel,Melanoma,0,histo,45.0,female,lower extremity,./data/wound/ham100\ISIC_0026258.jpg
+ISIC_0028807,HAM_0003429,bcc,Basal Cell Carcinoma,2,histo,70.0,male,back,./data/wound/ham100\ISIC_0028807.jpg
+ISIC_0027389,HAM_0005332,nv,Melanocytic Nevi,1,follow_up,45.0,female,abdomen,./data/wound/ham100\ISIC_0027389.jpg
+ISIC_0029202,HAM_0002355,bkl,Benign Keratosis,4,consensus,35.0,male,abdomen,./data/wound/ham100\ISIC_0029202.jpg
+ISIC_0027954,HAM_0002034,bkl,Benign Keratosis,4,consensus,5.0,male,abdomen,./data/wound/ham100\ISIC_0027954.jpg
+ISIC_0025197,HAM_0000460,vasc,Vascular Lesions,6,consensus,50.0,female,abdomen,./data/wound/ham100\ISIC_0025197.jpg
+ISIC_0026746,HAM_0000588,mel,Melanoma,0,histo,65.0,female,back,./data/wound/ham100\ISIC_0026746.jpg
+ISIC_0028148,HAM_0003176,mel,Melanoma,0,histo,85.0,male,chest,./data/wound/ham100\ISIC_0028148.jpg
+ISIC_0025577,HAM_0000005,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0025577.jpg
+ISIC_0026040,HAM_0006252,akiec,Actinic Keratoses,3,histo,70.0,female,face,./data/wound/ham100\ISIC_0026040.jpg
+ISIC_0026545,HAM_0001299,mel,Melanoma,0,histo,55.0,female,back,./data/wound/ham100\ISIC_0026545.jpg
+ISIC_0024873,HAM_0004925,nv,Melanocytic Nevi,1,follow_up,35.0,male,back,./data/wound/ham100\ISIC_0024873.jpg
+ISIC_0029002,HAM_0003401,akiec,Actinic Keratoses,3,histo,55.0,male,face,./data/wound/ham100\ISIC_0029002.jpg
+ISIC_0025724,HAM_0003520,mel,Melanoma,0,histo,45.0,female,abdomen,./data/wound/ham100\ISIC_0025724.jpg
+ISIC_0029186,HAM_0006275,nv,Melanocytic Nevi,1,follow_up,35.0,male,lower extremity,./data/wound/ham100\ISIC_0029186.jpg
+ISIC_0026442,HAM_0000953,bcc,Basal Cell Carcinoma,2,histo,70.0,male,chest,./data/wound/ham100\ISIC_0026442.jpg
+ISIC_0028463,HAM_0002186,mel,Melanoma,0,histo,60.0,female,back,./data/wound/ham100\ISIC_0028463.jpg
+ISIC_0026438,HAM_0004850,mel,Melanoma,0,histo,30.0,female,trunk,./data/wound/ham100\ISIC_0026438.jpg
+ISIC_0026930,HAM_0002970,mel,Melanoma,0,histo,60.0,male,chest,./data/wound/ham100\ISIC_0026930.jpg
+ISIC_0025263,HAM_0003705,nv,Melanocytic Nevi,1,follow_up,50.0,male,trunk,./data/wound/ham100\ISIC_0025263.jpg
+ISIC_0025244,HAM_0000845,vasc,Vascular Lesions,6,consensus,45.0,female,trunk,./data/wound/ham100\ISIC_0025244.jpg
+ISIC_0028894,HAM_0003639,nv,Melanocytic Nevi,1,histo,60.0,female,abdomen,./data/wound/ham100\ISIC_0028894.jpg
+ISIC_0025714,HAM_0000458,nv,Melanocytic Nevi,1,follow_up,20.0,male,back,./data/wound/ham100\ISIC_0025714.jpg
+ISIC_0028854,HAM_0005356,akiec,Actinic Keratoses,3,histo,60.0,male,face,./data/wound/ham100\ISIC_0028854.jpg
+ISIC_0028897,HAM_0002109,mel,Melanoma,0,histo,75.0,female,back,./data/wound/ham100\ISIC_0028897.jpg
+ISIC_0029021,HAM_0004746,mel,Melanoma,0,histo,65.0,female,back,./data/wound/ham100\ISIC_0029021.jpg
+ISIC_0028551,HAM_0000667,nv,Melanocytic Nevi,1,histo,75.0,male,lower extremity,./data/wound/ham100\ISIC_0028551.jpg
+ISIC_0028735,HAM_0005663,df,Dermatofibroma,5,consensus,30.0,male,lower extremity,./data/wound/ham100\ISIC_0028735.jpg
+ISIC_0027047,HAM_0001786,akiec,Actinic Keratoses,3,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0027047.jpg
+ISIC_0027550,HAM_0004297,akiec,Actinic Keratoses,3,histo,65.0,female,upper extremity,./data/wound/ham100\ISIC_0027550.jpg
+ISIC_0028750,HAM_0000318,bkl,Benign Keratosis,4,histo,55.0,female,face,./data/wound/ham100\ISIC_0028750.jpg
+ISIC_0025391,HAM_0005535,mel,Melanoma,0,histo,55.0,male,back,./data/wound/ham100\ISIC_0025391.jpg
+ISIC_0028644,HAM_0001176,akiec,Actinic Keratoses,3,histo,65.0,female,abdomen,./data/wound/ham100\ISIC_0028644.jpg
+ISIC_0027249,HAM_0001869,nv,Melanocytic Nevi,1,histo,55.0,female,hand,./data/wound/ham100\ISIC_0027249.jpg
+ISIC_0024313,HAM_0002869,mel,Melanoma,0,histo,50.0,female,back,./data/wound/ham100\ISIC_0024313.jpg
+ISIC_0028419,HAM_0003941,bcc,Basal Cell Carcinoma,2,histo,35.0,male,face,./data/wound/ham100\ISIC_0028419.jpg
+ISIC_0028792,HAM_0001608,bkl,Benign Keratosis,4,histo,65.0,male,face,./data/wound/ham100\ISIC_0028792.jpg
+ISIC_0027094,HAM_0001292,bkl,Benign Keratosis,4,histo,60.0,male,back,./data/wound/ham100\ISIC_0027094.jpg
+ISIC_0025589,HAM_0004397,mel,Melanoma,0,histo,55.0,female,neck,./data/wound/ham100\ISIC_0025589.jpg
+ISIC_0024786,HAM_0002227,bkl,Benign Keratosis,4,histo,70.0,male,lower extremity,./data/wound/ham100\ISIC_0024786.jpg
+ISIC_0028730,HAM_0005282,akiec,Actinic Keratoses,3,histo,65.0,male,lower extremity,./data/wound/ham100\ISIC_0028730.jpg
+ISIC_0025278,HAM_0002795,nv,Melanocytic Nevi,1,consensus,30.0,female,back,./data/wound/ham100\ISIC_0025278.jpg
+ISIC_0025954,HAM_0002706,df,Dermatofibroma,5,histo,40.0,male,lower extremity,./data/wound/ham100\ISIC_0025954.jpg
+ISIC_0025771,HAM_0001841,df,Dermatofibroma,5,consensus,35.0,female,lower extremity,./data/wound/ham100\ISIC_0025771.jpg
+ISIC_0024747,HAM_0001566,vasc,Vascular Lesions,6,consensus,70.0,female,face,./data/wound/ham100\ISIC_0024747.jpg
+ISIC_0028747,HAM_0007262,bcc,Basal Cell Carcinoma,2,histo,85.0,male,scalp,./data/wound/ham100\ISIC_0028747.jpg
+ISIC_0029163,HAM_0006692,mel,Melanoma,0,histo,80.0,male,scalp,./data/wound/ham100\ISIC_0029163.jpg
+ISIC_0026720,HAM_0000688,akiec,Actinic Keratoses,3,histo,75.0,male,lower extremity,./data/wound/ham100\ISIC_0026720.jpg
+ISIC_0029135,HAM_0007043,bkl,Benign Keratosis,4,consensus,75.0,male,face,./data/wound/ham100\ISIC_0029135.jpg
+ISIC_0028497,HAM_0006533,bkl,Benign Keratosis,4,consensus,80.0,male,face,./data/wound/ham100\ISIC_0028497.jpg
+ISIC_0027710,HAM_0001062,bkl,Benign Keratosis,4,consensus,50.0,male,trunk,./data/wound/ham100\ISIC_0027710.jpg
+ISIC_0025365,HAM_0000532,nv,Melanocytic Nevi,1,follow_up,45.0,female,foot,./data/wound/ham100\ISIC_0025365.jpg
+ISIC_0026566,HAM_0004078,bkl,Benign Keratosis,4,consensus,70.0,female,trunk,./data/wound/ham100\ISIC_0026566.jpg
+ISIC_0026506,HAM_0000871,mel,Melanoma,0,histo,40.0,female,trunk,./data/wound/ham100\ISIC_0026506.jpg
+ISIC_0028512,HAM_0003350,mel,Melanoma,0,histo,60.0,male,chest,./data/wound/ham100\ISIC_0028512.jpg
+ISIC_0027044,HAM_0002871,df,Dermatofibroma,5,consensus,35.0,female,lower extremity,./data/wound/ham100\ISIC_0027044.jpg
+ISIC_0024468,HAM_0006301,akiec,Actinic Keratoses,3,histo,75.0,male,neck,./data/wound/ham100\ISIC_0024468.jpg
+ISIC_0024668,HAM_0005007,nv,Melanocytic Nevi,1,histo,25.0,female,unknown,./data/wound/ham100\ISIC_0024668.jpg
+ISIC_0028494,HAM_0005110,nv,Melanocytic Nevi,1,histo,20.0,female,back,./data/wound/ham100\ISIC_0028494.jpg
+ISIC_0025790,HAM_0001004,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0025790.jpg
+ISIC_0024915,HAM_0003789,bkl,Benign Keratosis,4,confocal,55.0,female,face,./data/wound/ham100\ISIC_0024915.jpg
+ISIC_0026580,HAM_0005008,nv,Melanocytic Nevi,1,histo,60.0,male,lower extremity,./data/wound/ham100\ISIC_0026580.jpg
+ISIC_0028611,HAM_0004695,bkl,Benign Keratosis,4,histo,80.0,female,lower extremity,./data/wound/ham100\ISIC_0028611.jpg
+ISIC_0027216,HAM_0007129,df,Dermatofibroma,5,consensus,60.0,female,lower extremity,./data/wound/ham100\ISIC_0027216.jpg
+ISIC_0026132,HAM_0004992,akiec,Actinic Keratoses,3,histo,70.0,male,chest,./data/wound/ham100\ISIC_0026132.jpg
+ISIC_0024982,HAM_0005199,bkl,Benign Keratosis,4,histo,55.0,male,face,./data/wound/ham100\ISIC_0024982.jpg
+ISIC_0027144,HAM_0005064,mel,Melanoma,0,histo,40.0,female,back,./data/wound/ham100\ISIC_0027144.jpg
+ISIC_0025099,HAM_0004641,bkl,Benign Keratosis,4,histo,60.0,male,abdomen,./data/wound/ham100\ISIC_0025099.jpg
+ISIC_0026490,HAM_0006291,vasc,Vascular Lesions,6,consensus,65.0,female,trunk,./data/wound/ham100\ISIC_0026490.jpg
+ISIC_0025387,HAM_0000792,bkl,Benign Keratosis,4,consensus,70.0,female,back,./data/wound/ham100\ISIC_0025387.jpg
+ISIC_0025903,HAM_0002129,df,Dermatofibroma,5,consensus,60.0,male,abdomen,./data/wound/ham100\ISIC_0025903.jpg
+ISIC_0028342,HAM_0006008,nv,Melanocytic Nevi,1,follow_up,35.0,female,lower extremity,./data/wound/ham100\ISIC_0028342.jpg
+ISIC_0029119,HAM_0003932,nv,Melanocytic Nevi,1,histo,55.0,male,back,./data/wound/ham100\ISIC_0029119.jpg
+ISIC_0028190,HAM_0002734,akiec,Actinic Keratoses,3,histo,45.0,male,face,./data/wound/ham100\ISIC_0028190.jpg
+ISIC_0025302,HAM_0007421,df,Dermatofibroma,5,histo,60.0,female,lower extremity,./data/wound/ham100\ISIC_0025302.jpg
+ISIC_0026868,HAM_0005251,mel,Melanoma,0,histo,75.0,male,lower extremity,./data/wound/ham100\ISIC_0026868.jpg
+ISIC_0029263,HAM_0002689,bcc,Basal Cell Carcinoma,2,histo,60.0,male,lower extremity,./data/wound/ham100\ISIC_0029263.jpg
+ISIC_0028556,HAM_0002421,bcc,Basal Cell Carcinoma,2,histo,55.0,male,back,./data/wound/ham100\ISIC_0028556.jpg
+ISIC_0029260,HAM_0000843,bkl,Benign Keratosis,4,histo,70.0,male,face,./data/wound/ham100\ISIC_0029260.jpg
+ISIC_0026254,HAM_0006816,df,Dermatofibroma,5,consensus,45.0,male,lower extremity,./data/wound/ham100\ISIC_0026254.jpg
+ISIC_0025856,HAM_0003165,bkl,Benign Keratosis,4,consensus,55.0,male,trunk,./data/wound/ham100\ISIC_0025856.jpg
+ISIC_0026072,HAM_0006622,bkl,Benign Keratosis,4,histo,45.0,male,face,./data/wound/ham100\ISIC_0026072.jpg
+ISIC_0027270,HAM_0000835,bkl,Benign Keratosis,4,confocal,55.0,female,face,./data/wound/ham100\ISIC_0027270.jpg
+ISIC_0028714,HAM_0005713,vasc,Vascular Lesions,6,histo,60.0,female,neck,./data/wound/ham100\ISIC_0028714.jpg
+ISIC_0027997,HAM_0004008,nv,Melanocytic Nevi,1,histo,70.0,female,back,./data/wound/ham100\ISIC_0027997.jpg
+ISIC_0027744,HAM_0005309,bcc,Basal Cell Carcinoma,2,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0027744.jpg
+ISIC_0028596,HAM_0003322,nv,Melanocytic Nevi,1,consensus,50.0,female,face,./data/wound/ham100\ISIC_0028596.jpg
+ISIC_0026321,HAM_0006047,bcc,Basal Cell Carcinoma,2,histo,65.0,female,scalp,./data/wound/ham100\ISIC_0026321.jpg
+ISIC_0028404,HAM_0000881,bkl,Benign Keratosis,4,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0028404.jpg
+ISIC_0027605,HAM_0005266,nv,Melanocytic Nevi,1,follow_up,60.0,male,lower extremity,./data/wound/ham100\ISIC_0027605.jpg
+ISIC_0027742,HAM_0005203,mel,Melanoma,0,histo,60.0,male,back,./data/wound/ham100\ISIC_0027742.jpg
+ISIC_0025130,HAM_0000718,akiec,Actinic Keratoses,3,histo,80.0,female,face,./data/wound/ham100\ISIC_0025130.jpg
+ISIC_0026301,HAM_0004917,bkl,Benign Keratosis,4,histo,65.0,male,lower extremity,./data/wound/ham100\ISIC_0026301.jpg
+ISIC_0024422,HAM_0001605,bkl,Benign Keratosis,4,histo,75.0,male,upper extremity,./data/wound/ham100\ISIC_0024422.jpg
+ISIC_0028885,HAM_0005427,vasc,Vascular Lesions,6,consensus,75.0,male,back,./data/wound/ham100\ISIC_0028885.jpg
+ISIC_0028053,HAM_0002237,nv,Melanocytic Nevi,1,follow_up,55.0,male,trunk,./data/wound/ham100\ISIC_0028053.jpg
+ISIC_0027916,HAM_0005952,bkl,Benign Keratosis,4,histo,80.0,male,back,./data/wound/ham100\ISIC_0027916.jpg
+ISIC_0029270,HAM_0006099,bkl,Benign Keratosis,4,consensus,55.0,female,face,./data/wound/ham100\ISIC_0029270.jpg
+ISIC_0028246,HAM_0005538,nv,Melanocytic Nevi,1,follow_up,45.0,male,abdomen,./data/wound/ham100\ISIC_0028246.jpg
+ISIC_0028168,HAM_0005371,bcc,Basal Cell Carcinoma,2,histo,65.0,female,face,./data/wound/ham100\ISIC_0028168.jpg
+ISIC_0028582,HAM_0004302,mel,Melanoma,0,histo,60.0,male,abdomen,./data/wound/ham100\ISIC_0028582.jpg
+ISIC_0025202,HAM_0007039,nv,Melanocytic Nevi,1,follow_up,80.0,male,lower extremity,./data/wound/ham100\ISIC_0025202.jpg
+ISIC_0026275,HAM_0005804,bcc,Basal Cell Carcinoma,2,histo,85.0,male,face,./data/wound/ham100\ISIC_0026275.jpg
+ISIC_0025543,HAM_0005735,mel,Melanoma,0,histo,85.0,female,face,./data/wound/ham100\ISIC_0025543.jpg
+ISIC_0028537,HAM_0000856,mel,Melanoma,0,histo,35.0,male,back,./data/wound/ham100\ISIC_0028537.jpg
+ISIC_0025696,HAM_0002472,akiec,Actinic Keratoses,3,histo,60.0,male,face,./data/wound/ham100\ISIC_0025696.jpg
+ISIC_0026273,HAM_0000164,bkl,Benign Keratosis,4,histo,60.0,male,chest,./data/wound/ham100\ISIC_0026273.jpg
+ISIC_0028818,HAM_0003694,bcc,Basal Cell Carcinoma,2,histo,70.0,male,foot,./data/wound/ham100\ISIC_0028818.jpg
+ISIC_0024640,HAM_0005467,mel,Melanoma,0,histo,55.0,female,back,./data/wound/ham100\ISIC_0024640.jpg
+ISIC_0027562,HAM_0007622,akiec,Actinic Keratoses,3,histo,60.0,female,face,./data/wound/ham100\ISIC_0027562.jpg
+ISIC_0026516,HAM_0003520,mel,Melanoma,0,histo,45.0,female,abdomen,./data/wound/ham100\ISIC_0026516.jpg
+ISIC_0025620,HAM_0001818,nv,Melanocytic Nevi,1,histo,30.0,male,abdomen,./data/wound/ham100\ISIC_0025620.jpg
+ISIC_0029193,HAM_0006834,bcc,Basal Cell Carcinoma,2,histo,85.0,male,face,./data/wound/ham100\ISIC_0029193.jpg
+ISIC_0024471,HAM_0000299,bkl,Benign Keratosis,4,histo,55.0,male,upper extremity,./data/wound/ham100\ISIC_0024471.jpg
+ISIC_0026976,HAM_0000358,mel,Melanoma,0,histo,60.0,male,back,./data/wound/ham100\ISIC_0026976.jpg
+ISIC_0025878,HAM_0001231,nv,Melanocytic Nevi,1,follow_up,45.0,male,trunk,./data/wound/ham100\ISIC_0025878.jpg
+ISIC_0028677,HAM_0001711,bcc,Basal Cell Carcinoma,2,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0028677.jpg
+ISIC_0025996,HAM_0003990,mel,Melanoma,0,histo,60.0,male,back,./data/wound/ham100\ISIC_0025996.jpg
+ISIC_0027754,HAM_0002535,bkl,Benign Keratosis,4,histo,50.0,female,face,./data/wound/ham100\ISIC_0027754.jpg
+ISIC_0027004,HAM_0003826,bcc,Basal Cell Carcinoma,2,histo,70.0,male,chest,./data/wound/ham100\ISIC_0027004.jpg
+ISIC_0024942,HAM_0002220,nv,Melanocytic Nevi,1,follow_up,65.0,female,trunk,./data/wound/ham100\ISIC_0024942.jpg
+ISIC_0027788,HAM_0002812,bcc,Basal Cell Carcinoma,2,histo,75.0,female,back,./data/wound/ham100\ISIC_0027788.jpg
+ISIC_0028227,HAM_0006877,mel,Melanoma,0,histo,55.0,male,upper extremity,./data/wound/ham100\ISIC_0028227.jpg
+ISIC_0024525,HAM_0005540,mel,Melanoma,0,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0024525.jpg
+ISIC_0026721,HAM_0002790,nv,Melanocytic Nevi,1,follow_up,50.0,female,trunk,./data/wound/ham100\ISIC_0026721.jpg
+ISIC_0028107,HAM_0003135,bcc,Basal Cell Carcinoma,2,histo,55.0,male,chest,./data/wound/ham100\ISIC_0028107.jpg
+ISIC_0027991,HAM_0002722,bkl,Benign Keratosis,4,histo,55.0,male,back,./data/wound/ham100\ISIC_0027991.jpg
+ISIC_0024333,HAM_0007511,mel,Melanoma,0,histo,85.0,male,lower extremity,./data/wound/ham100\ISIC_0024333.jpg
+ISIC_0025019,HAM_0001415,bcc,Basal Cell Carcinoma,2,histo,65.0,male,chest,./data/wound/ham100\ISIC_0025019.jpg
+ISIC_0026765,HAM_0001474,akiec,Actinic Keratoses,3,histo,55.0,female,chest,./data/wound/ham100\ISIC_0026765.jpg
+ISIC_0025373,HAM_0007569,df,Dermatofibroma,5,consensus,35.0,female,lower extremity,./data/wound/ham100\ISIC_0025373.jpg
+ISIC_0025603,HAM_0004579,mel,Melanoma,0,histo,75.0,male,trunk,./data/wound/ham100\ISIC_0025603.jpg
+ISIC_0028159,HAM_0006146,nv,Melanocytic Nevi,1,histo,40.0,female,scalp,./data/wound/ham100\ISIC_0028159.jpg
+ISIC_0025612,HAM_0002177,vasc,Vascular Lesions,6,consensus,45.0,female,neck,./data/wound/ham100\ISIC_0025612.jpg
+ISIC_0027598,HAM_0002848,df,Dermatofibroma,5,consensus,60.0,female,lower extremity,./data/wound/ham100\ISIC_0027598.jpg
+ISIC_0026128,HAM_0006033,nv,Melanocytic Nevi,1,follow_up,65.0,female,back,./data/wound/ham100\ISIC_0026128.jpg
+ISIC_0027030,HAM_0004254,mel,Melanoma,0,histo,65.0,female,lower extremity,./data/wound/ham100\ISIC_0027030.jpg
+ISIC_0027953,HAM_0006907,bkl,Benign Keratosis,4,histo,35.0,female,lower extremity,./data/wound/ham100\ISIC_0027953.jpg
+ISIC_0028132,HAM_0005413,akiec,Actinic Keratoses,3,histo,80.0,female,face,./data/wound/ham100\ISIC_0028132.jpg
+ISIC_0024402,HAM_0004542,vasc,Vascular Lesions,6,consensus,0.0,female,back,./data/wound/ham100\ISIC_0024402.jpg
+ISIC_0026643,HAM_0005469,bcc,Basal Cell Carcinoma,2,histo,75.0,male,lower extremity,./data/wound/ham100\ISIC_0026643.jpg
+ISIC_0028238,HAM_0005776,bcc,Basal Cell Carcinoma,2,histo,80.0,male,back,./data/wound/ham100\ISIC_0028238.jpg
+ISIC_0025680,HAM_0000415,vasc,Vascular Lesions,6,consensus,55.0,female,trunk,./data/wound/ham100\ISIC_0025680.jpg
+ISIC_0025826,HAM_0005585,bcc,Basal Cell Carcinoma,2,histo,65.0,female,back,./data/wound/ham100\ISIC_0025826.jpg
+ISIC_0025059,HAM_0000450,nv,Melanocytic Nevi,1,follow_up,40.0,female,lower extremity,./data/wound/ham100\ISIC_0025059.jpg
+ISIC_0026473,HAM_0003110,df,Dermatofibroma,5,histo,65.0,male,lower extremity,./data/wound/ham100\ISIC_0026473.jpg
+ISIC_0024350,HAM_0006264,nv,Melanocytic Nevi,1,follow_up,35.0,male,lower extremity,./data/wound/ham100\ISIC_0024350.jpg
+ISIC_0028973,HAM_0005665,bcc,Basal Cell Carcinoma,2,histo,85.0,female,back,./data/wound/ham100\ISIC_0028973.jpg
+ISIC_0026702,HAM_0005228,akiec,Actinic Keratoses,3,histo,80.0,female,face,./data/wound/ham100\ISIC_0026702.jpg
+ISIC_0028773,HAM_0004354,mel,Melanoma,0,histo,70.0,male,abdomen,./data/wound/ham100\ISIC_0028773.jpg
+ISIC_0024363,HAM_0004534,nv,Melanocytic Nevi,1,histo,40.0,male,back,./data/wound/ham100\ISIC_0024363.jpg
+ISIC_0026474,HAM_0003950,nv,Melanocytic Nevi,1,follow_up,40.0,male,lower extremity,./data/wound/ham100\ISIC_0026474.jpg
+ISIC_0025668,HAM_0007051,df,Dermatofibroma,5,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0025668.jpg
+ISIC_0026713,HAM_0006138,vasc,Vascular Lesions,6,consensus,35.0,female,hand,./data/wound/ham100\ISIC_0026713.jpg
+ISIC_0026565,HAM_0002465,nv,Melanocytic Nevi,1,follow_up,40.0,female,trunk,./data/wound/ham100\ISIC_0026565.jpg
+ISIC_0024848,HAM_0007474,bcc,Basal Cell Carcinoma,2,histo,80.0,male,back,./data/wound/ham100\ISIC_0024848.jpg
+ISIC_0028499,HAM_0004976,akiec,Actinic Keratoses,3,histo,80.0,female,upper extremity,./data/wound/ham100\ISIC_0028499.jpg
+ISIC_0025699,HAM_0005082,bkl,Benign Keratosis,4,histo,65.0,female,lower extremity,./data/wound/ham100\ISIC_0025699.jpg
+ISIC_0025557,HAM_0001900,bcc,Basal Cell Carcinoma,2,histo,80.0,female,chest,./data/wound/ham100\ISIC_0025557.jpg
+ISIC_0024971,HAM_0005325,bkl,Benign Keratosis,4,histo,50.0,male,neck,./data/wound/ham100\ISIC_0024971.jpg
+ISIC_0026417,HAM_0005663,df,Dermatofibroma,5,consensus,30.0,male,lower extremity,./data/wound/ham100\ISIC_0026417.jpg
+ISIC_0028579,HAM_0001811,mel,Melanoma,0,histo,35.0,female,neck,./data/wound/ham100\ISIC_0028579.jpg
+ISIC_0027834,HAM_0002138,nv,Melanocytic Nevi,1,follow_up,45.0,male,abdomen,./data/wound/ham100\ISIC_0027834.jpg
+ISIC_0025500,HAM_0004047,mel,Melanoma,0,histo,55.0,female,upper extremity,./data/wound/ham100\ISIC_0025500.jpg
+ISIC_0025691,HAM_0000065,bcc,Basal Cell Carcinoma,2,histo,50.0,female,abdomen,./data/wound/ham100\ISIC_0025691.jpg
+ISIC_0026877,HAM_0004354,mel,Melanoma,0,histo,70.0,male,abdomen,./data/wound/ham100\ISIC_0026877.jpg
+ISIC_0027755,HAM_0002533,nv,Melanocytic Nevi,1,histo,30.0,female,back,./data/wound/ham100\ISIC_0027755.jpg
+ISIC_0025596,HAM_0005938,vasc,Vascular Lesions,6,consensus,45.0,female,abdomen,./data/wound/ham100\ISIC_0025596.jpg
+ISIC_0027350,HAM_0002970,mel,Melanoma,0,histo,60.0,male,chest,./data/wound/ham100\ISIC_0027350.jpg
+ISIC_0026443,HAM_0002902,bkl,Benign Keratosis,4,histo,80.0,female,lower extremity,./data/wound/ham100\ISIC_0026443.jpg
+ISIC_0027585,HAM_0000785,nv,Melanocytic Nevi,1,follow_up,55.0,female,neck,./data/wound/ham100\ISIC_0027585.jpg
+ISIC_0028662,HAM_0002042,bkl,Benign Keratosis,4,confocal,75.0,female,face,./data/wound/ham100\ISIC_0028662.jpg
+ISIC_0024972,HAM_0001284,mel,Melanoma,0,histo,75.0,female,ear,./data/wound/ham100\ISIC_0024972.jpg
+ISIC_0027717,HAM_0005647,nv,Melanocytic Nevi,1,follow_up,50.0,male,upper extremity,./data/wound/ham100\ISIC_0027717.jpg
+ISIC_0025791,HAM_0006223,mel,Melanoma,0,histo,80.0,male,foot,./data/wound/ham100\ISIC_0025791.jpg
+ISIC_0024647,HAM_0006764,mel,Melanoma,0,histo,85.0,female,lower extremity,./data/wound/ham100\ISIC_0024647.jpg
+ISIC_0028926,HAM_0000720,df,Dermatofibroma,5,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0028926.jpg
+ISIC_0027354,HAM_0007359,bkl,Benign Keratosis,4,histo,55.0,female,chest,./data/wound/ham100\ISIC_0027354.jpg
+ISIC_0026156,HAM_0005068,bcc,Basal Cell Carcinoma,2,histo,80.0,male,face,./data/wound/ham100\ISIC_0026156.jpg
+ISIC_0025016,HAM_0007125,bkl,Benign Keratosis,4,histo,75.0,male,back,./data/wound/ham100\ISIC_0025016.jpg
+ISIC_0026085,HAM_0001858,bkl,Benign Keratosis,4,histo,85.0,male,scalp,./data/wound/ham100\ISIC_0026085.jpg
+ISIC_0027141,HAM_0000024,df,Dermatofibroma,5,consensus,45.0,female,lower extremity,./data/wound/ham100\ISIC_0027141.jpg
+ISIC_0024886,HAM_0001353,mel,Melanoma,0,histo,55.0,female,face,./data/wound/ham100\ISIC_0024886.jpg
+ISIC_0028651,HAM_0004496,df,Dermatofibroma,5,consensus,55.0,female,lower extremity,./data/wound/ham100\ISIC_0028651.jpg
+ISIC_0027597,HAM_0005242,nv,Melanocytic Nevi,1,follow_up,45.0,female,back,./data/wound/ham100\ISIC_0027597.jpg
+ISIC_0028163,HAM_0006617,vasc,Vascular Lesions,6,histo,25.0,female,abdomen,./data/wound/ham100\ISIC_0028163.jpg
+ISIC_0028051,HAM_0006636,mel,Melanoma,0,histo,45.0,male,back,./data/wound/ham100\ISIC_0028051.jpg
+ISIC_0024562,HAM_0002745,akiec,Actinic Keratoses,3,histo,75.0,male,chest,./data/wound/ham100\ISIC_0024562.jpg
+ISIC_0027884,HAM_0006024,akiec,Actinic Keratoses,3,histo,60.0,male,face,./data/wound/ham100\ISIC_0027884.jpg
+ISIC_0029029,HAM_0001763,bkl,Benign Keratosis,4,histo,60.0,female,hand,./data/wound/ham100\ISIC_0029029.jpg
+ISIC_0028577,HAM_0007139,bcc,Basal Cell Carcinoma,2,histo,65.0,female,lower extremity,./data/wound/ham100\ISIC_0028577.jpg
+ISIC_0024634,HAM_0005933,bcc,Basal Cell Carcinoma,2,histo,80.0,female,back,./data/wound/ham100\ISIC_0024634.jpg
+ISIC_0024845,HAM_0003487,df,Dermatofibroma,5,consensus,40.0,male,lower extremity,./data/wound/ham100\ISIC_0024845.jpg
+ISIC_0027829,HAM_0004034,akiec,Actinic Keratoses,3,histo,55.0,female,face,./data/wound/ham100\ISIC_0027829.jpg
+ISIC_0027719,HAM_0007354,akiec,Actinic Keratoses,3,histo,60.0,male,back,./data/wound/ham100\ISIC_0027719.jpg
+ISIC_0027931,HAM_0001220,nv,Melanocytic Nevi,1,histo,60.0,female,chest,./data/wound/ham100\ISIC_0027931.jpg
+ISIC_0028790,HAM_0005276,df,Dermatofibroma,5,histo,75.0,male,back,./data/wound/ham100\ISIC_0028790.jpg
+ISIC_0029053,HAM_0002812,bcc,Basal Cell Carcinoma,2,histo,75.0,female,back,./data/wound/ham100\ISIC_0029053.jpg
+ISIC_0025709,HAM_0003102,mel,Melanoma,0,histo,65.0,male,face,./data/wound/ham100\ISIC_0025709.jpg
+ISIC_0024880,HAM_0005157,bkl,Benign Keratosis,4,histo,40.0,male,chest,./data/wound/ham100\ISIC_0024880.jpg
+ISIC_0025971,HAM_0000504,bcc,Basal Cell Carcinoma,2,histo,45.0,male,back,./data/wound/ham100\ISIC_0025971.jpg
+ISIC_0024400,HAM_0006751,mel,Melanoma,0,histo,75.0,female,unknown,./data/wound/ham100\ISIC_0024400.jpg
+ISIC_0029041,HAM_0006898,akiec,Actinic Keratoses,3,histo,80.0,male,scalp,./data/wound/ham100\ISIC_0029041.jpg
+ISIC_0028109,HAM_0000814,mel,Melanoma,0,histo,65.0,male,back,./data/wound/ham100\ISIC_0028109.jpg
+ISIC_0024897,HAM_0003716,bcc,Basal Cell Carcinoma,2,histo,75.0,female,back,./data/wound/ham100\ISIC_0024897.jpg
+ISIC_0025301,HAM_0000987,bcc,Basal Cell Carcinoma,2,histo,70.0,male,back,./data/wound/ham100\ISIC_0025301.jpg
+ISIC_0025029,HAM_0003105,akiec,Actinic Keratoses,3,histo,75.0,female,upper extremity,./data/wound/ham100\ISIC_0025029.jpg
+ISIC_0029184,HAM_0005454,nv,Melanocytic Nevi,1,follow_up,45.0,female,trunk,./data/wound/ham100\ISIC_0029184.jpg
+ISIC_0029272,HAM_0002911,mel,Melanoma,0,histo,60.0,female,back,./data/wound/ham100\ISIC_0029272.jpg
+ISIC_0025530,HAM_0002313,bcc,Basal Cell Carcinoma,2,histo,80.0,female,foot,./data/wound/ham100\ISIC_0025530.jpg
+ISIC_0024818,HAM_0006645,nv,Melanocytic Nevi,1,consensus,40.0,male,back,./data/wound/ham100\ISIC_0024818.jpg
+ISIC_0024358,HAM_0000933,bkl,Benign Keratosis,4,histo,60.0,female,back,./data/wound/ham100\ISIC_0024358.jpg
+ISIC_0027326,HAM_0005874,bkl,Benign Keratosis,4,consensus,75.0,male,abdomen,./data/wound/ham100\ISIC_0027326.jpg
+ISIC_0026756,HAM_0000390,nv,Melanocytic Nevi,1,follow_up,30.0,female,trunk,./data/wound/ham100\ISIC_0026756.jpg
+ISIC_0027576,HAM_0003063,nv,Melanocytic Nevi,1,follow_up,45.0,female,lower extremity,./data/wound/ham100\ISIC_0027576.jpg
+ISIC_0025219,HAM_0005588,mel,Melanoma,0,histo,80.0,female,lower extremity,./data/wound/ham100\ISIC_0025219.jpg
+ISIC_0026018,HAM_0005883,bkl,Benign Keratosis,4,histo,65.0,male,back,./data/wound/ham100\ISIC_0026018.jpg
+ISIC_0028431,HAM_0004653,vasc,Vascular Lesions,6,consensus,50.0,male,abdomen,./data/wound/ham100\ISIC_0028431.jpg
+ISIC_0026571,HAM_0006037,mel,Melanoma,0,histo,40.0,female,chest,./data/wound/ham100\ISIC_0026571.jpg
+ISIC_0027802,HAM_0006560,akiec,Actinic Keratoses,3,histo,50.0,male,face,./data/wound/ham100\ISIC_0027802.jpg
+ISIC_0024517,HAM_0001894,akiec,Actinic Keratoses,3,histo,65.0,male,back,./data/wound/ham100\ISIC_0024517.jpg
+ISIC_0027440,HAM_0003025,nv,Melanocytic Nevi,1,follow_up,35.0,female,trunk,./data/wound/ham100\ISIC_0027440.jpg
+ISIC_0027795,HAM_0001526,akiec,Actinic Keratoses,3,histo,70.0,male,ear,./data/wound/ham100\ISIC_0027795.jpg
+ISIC_0025213,HAM_0003150,nv,Melanocytic Nevi,1,follow_up,45.0,female,lower extremity,./data/wound/ham100\ISIC_0025213.jpg
+ISIC_0024931,HAM_0005488,bcc,Basal Cell Carcinoma,2,histo,85.0,male,upper extremity,./data/wound/ham100\ISIC_0024931.jpg
+ISIC_0026770,HAM_0002491,mel,Melanoma,0,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0026770.jpg
+ISIC_0028223,HAM_0006595,bkl,Benign Keratosis,4,histo,55.0,female,face,./data/wound/ham100\ISIC_0028223.jpg
+ISIC_0025196,HAM_0005924,akiec,Actinic Keratoses,3,histo,80.0,female,upper extremity,./data/wound/ham100\ISIC_0025196.jpg
+ISIC_0027046,HAM_0005371,bcc,Basal Cell Carcinoma,2,histo,65.0,female,face,./data/wound/ham100\ISIC_0027046.jpg
+ISIC_0026940,HAM_0005973,bcc,Basal Cell Carcinoma,2,histo,75.0,male,lower extremity,./data/wound/ham100\ISIC_0026940.jpg
+ISIC_0028929,HAM_0000588,mel,Melanoma,0,histo,65.0,female,back,./data/wound/ham100\ISIC_0028929.jpg
+ISIC_0025234,HAM_0004739,mel,Melanoma,0,histo,70.0,male,back,./data/wound/ham100\ISIC_0025234.jpg
+ISIC_0027295,HAM_0003913,bkl,Benign Keratosis,4,histo,60.0,male,hand,./data/wound/ham100\ISIC_0027295.jpg
+ISIC_0025964,HAM_0000871,mel,Melanoma,0,histo,40.0,female,chest,./data/wound/ham100\ISIC_0025964.jpg
+ISIC_0028872,HAM_0000552,akiec,Actinic Keratoses,3,histo,55.0,male,lower extremity,./data/wound/ham100\ISIC_0028872.jpg
+ISIC_0025628,HAM_0005475,vasc,Vascular Lesions,6,consensus,80.0,male,abdomen,./data/wound/ham100\ISIC_0025628.jpg
+ISIC_0027846,HAM_0001183,bcc,Basal Cell Carcinoma,2,histo,65.0,female,back,./data/wound/ham100\ISIC_0027846.jpg
+ISIC_0024966,HAM_0004137,nv,Melanocytic Nevi,1,follow_up,45.0,female,abdomen,./data/wound/ham100\ISIC_0024966.jpg
+ISIC_0024797,HAM_0000828,nv,Melanocytic Nevi,1,follow_up,35.0,male,back,./data/wound/ham100\ISIC_0024797.jpg
+ISIC_0024553,HAM_0005330,df,Dermatofibroma,5,consensus,50.0,female,upper extremity,./data/wound/ham100\ISIC_0024553.jpg
+ISIC_0024669,HAM_0006617,vasc,Vascular Lesions,6,histo,25.0,female,abdomen,./data/wound/ham100\ISIC_0024669.jpg
+ISIC_0028795,HAM_0004568,akiec,Actinic Keratoses,3,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0028795.jpg
+ISIC_0028710,HAM_0004908,bkl,Benign Keratosis,4,histo,45.0,female,hand,./data/wound/ham100\ISIC_0028710.jpg
+ISIC_0028980,HAM_0003741,bcc,Basal Cell Carcinoma,2,histo,85.0,male,face,./data/wound/ham100\ISIC_0028980.jpg
+ISIC_0028473,HAM_0004889,bkl,Benign Keratosis,4,histo,75.0,male,upper extremity,./data/wound/ham100\ISIC_0028473.jpg
+ISIC_0024644,HAM_0004171,mel,Melanoma,0,histo,85.0,female,lower extremity,./data/wound/ham100\ISIC_0024644.jpg
+ISIC_0028762,HAM_0001080,nv,Melanocytic Nevi,1,follow_up,35.0,female,back,./data/wound/ham100\ISIC_0028762.jpg
+ISIC_0024329,HAM_0002954,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0024329.jpg
+ISIC_0025475,HAM_0003196,nv,Melanocytic Nevi,1,follow_up,45.0,female,lower extremity,./data/wound/ham100\ISIC_0025475.jpg
+ISIC_0027488,HAM_0003597,df,Dermatofibroma,5,consensus,45.0,male,lower extremity,./data/wound/ham100\ISIC_0027488.jpg
+ISIC_0025132,HAM_0000247,mel,Melanoma,0,histo,80.0,male,back,./data/wound/ham100\ISIC_0025132.jpg
+ISIC_0025748,HAM_0002752,mel,Melanoma,0,histo,70.0,male,lower extremity,./data/wound/ham100\ISIC_0025748.jpg
+ISIC_0027063,HAM_0004813,mel,Melanoma,0,histo,80.0,male,abdomen,./data/wound/ham100\ISIC_0027063.jpg
+ISIC_0028343,HAM_0004343,bkl,Benign Keratosis,4,histo,30.0,male,face,./data/wound/ham100\ISIC_0028343.jpg
+ISIC_0026408,HAM_0000271,nv,Melanocytic Nevi,1,follow_up,40.0,female,trunk,./data/wound/ham100\ISIC_0026408.jpg
+ISIC_0026754,HAM_0001446,mel,Melanoma,0,histo,65.0,female,scalp,./data/wound/ham100\ISIC_0026754.jpg
+ISIC_0027604,HAM_0002391,mel,Melanoma,0,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0027604.jpg
+ISIC_0029003,HAM_0004947,bkl,Benign Keratosis,4,histo,75.0,male,abdomen,./data/wound/ham100\ISIC_0029003.jpg
+ISIC_0028696,HAM_0003330,mel,Melanoma,0,histo,75.0,male,abdomen,./data/wound/ham100\ISIC_0028696.jpg
+ISIC_0027760,HAM_0003766,bkl,Benign Keratosis,4,histo,80.0,male,face,./data/wound/ham100\ISIC_0027760.jpg
+ISIC_0026068,HAM_0004413,vasc,Vascular Lesions,6,consensus,55.0,female,abdomen,./data/wound/ham100\ISIC_0026068.jpg
+ISIC_0028914,HAM_0001518,nv,Melanocytic Nevi,1,follow_up,45.0,female,lower extremity,./data/wound/ham100\ISIC_0028914.jpg
+ISIC_0024850,HAM_0007393,bkl,Benign Keratosis,4,consensus,55.0,female,face,./data/wound/ham100\ISIC_0024850.jpg
+ISIC_0026729,HAM_0006560,akiec,Actinic Keratoses,3,histo,50.0,male,face,./data/wound/ham100\ISIC_0026729.jpg
+ISIC_0029141,HAM_0004592,akiec,Actinic Keratoses,3,histo,60.0,female,face,./data/wound/ham100\ISIC_0029141.jpg
+ISIC_0026693,HAM_0003839,vasc,Vascular Lesions,6,histo,75.0,male,abdomen,./data/wound/ham100\ISIC_0026693.jpg
+ISIC_0026622,HAM_0007165,mel,Melanoma,0,histo,80.0,male,unknown,./data/wound/ham100\ISIC_0026622.jpg
+ISIC_0024662,HAM_0007532,vasc,Vascular Lesions,6,consensus,75.0,male,trunk,./data/wound/ham100\ISIC_0024662.jpg
+ISIC_0027950,HAM_0000193,akiec,Actinic Keratoses,3,histo,60.0,female,face,./data/wound/ham100\ISIC_0027950.jpg
+ISIC_0025578,HAM_0002218,vasc,Vascular Lesions,6,histo,5.0,male,back,./data/wound/ham100\ISIC_0025578.jpg
+ISIC_0026466,HAM_0000456,akiec,Actinic Keratoses,3,histo,65.0,female,upper extremity,./data/wound/ham100\ISIC_0026466.jpg
+ISIC_0026060,HAM_0005891,bkl,Benign Keratosis,4,histo,70.0,female,face,./data/wound/ham100\ISIC_0026060.jpg
+ISIC_0027613,HAM_0005684,df,Dermatofibroma,5,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0027613.jpg
+ISIC_0027825,HAM_0005268,bcc,Basal Cell Carcinoma,2,histo,55.0,male,chest,./data/wound/ham100\ISIC_0027825.jpg
+ISIC_0024586,HAM_0003832,mel,Melanoma,0,histo,60.0,female,lower extremity,./data/wound/ham100\ISIC_0024586.jpg
+ISIC_0026149,HAM_0005480,akiec,Actinic Keratoses,3,histo,65.0,male,face,./data/wound/ham100\ISIC_0026149.jpg
+ISIC_0026135,HAM_0006772,bkl,Benign Keratosis,4,consensus,75.0,female,trunk,./data/wound/ham100\ISIC_0026135.jpg
+ISIC_0024360,HAM_0005530,bcc,Basal Cell Carcinoma,2,histo,50.0,female,chest,./data/wound/ham100\ISIC_0024360.jpg
+ISIC_0026176,HAM_0002223,nv,Melanocytic Nevi,1,follow_up,25.0,female,trunk,./data/wound/ham100\ISIC_0026176.jpg
+ISIC_0028082,HAM_0006037,mel,Melanoma,0,histo,40.0,female,chest,./data/wound/ham100\ISIC_0028082.jpg
+ISIC_0026319,HAM_0003195,akiec,Actinic Keratoses,3,histo,80.0,male,chest,./data/wound/ham100\ISIC_0026319.jpg
+ISIC_0024774,HAM_0002903,bkl,Benign Keratosis,4,confocal,35.0,female,face,./data/wound/ham100\ISIC_0024774.jpg
+ISIC_0024310,HAM_0003350,mel,Melanoma,0,histo,60.0,male,chest,./data/wound/ham100\ISIC_0024310.jpg
+ISIC_0024710,HAM_0004609,akiec,Actinic Keratoses,3,histo,75.0,male,back,./data/wound/ham100\ISIC_0024710.jpg
+ISIC_0026803,HAM_0007355,bkl,Benign Keratosis,4,confocal,45.0,female,face,./data/wound/ham100\ISIC_0026803.jpg
+ISIC_0029243,HAM_0003120,bkl,Benign Keratosis,4,histo,55.0,female,face,./data/wound/ham100\ISIC_0029243.jpg
+ISIC_0025599,HAM_0004765,vasc,Vascular Lesions,6,histo,15.0,male,face,./data/wound/ham100\ISIC_0025599.jpg
+ISIC_0027388,HAM_0002192,bkl,Benign Keratosis,4,histo,80.0,female,lower extremity,./data/wound/ham100\ISIC_0027388.jpg
+ISIC_0027420,HAM_0001551,mel,Melanoma,0,histo,60.0,male,upper extremity,./data/wound/ham100\ISIC_0027420.jpg
+ISIC_0027863,HAM_0000320,mel,Melanoma,0,histo,55.0,male,back,./data/wound/ham100\ISIC_0027863.jpg
+ISIC_0025454,HAM_0001423,bkl,Benign Keratosis,4,consensus,70.0,male,back,./data/wound/ham100\ISIC_0025454.jpg
+ISIC_0026714,HAM_0004889,bkl,Benign Keratosis,4,histo,75.0,male,upper extremity,./data/wound/ham100\ISIC_0026714.jpg
+ISIC_0027021,HAM_0006940,mel,Melanoma,0,histo,55.0,male,upper extremity,./data/wound/ham100\ISIC_0027021.jpg
+ISIC_0027626,HAM_0004371,df,Dermatofibroma,5,histo,45.0,female,upper extremity,./data/wound/ham100\ISIC_0027626.jpg
+ISIC_0027668,HAM_0001386,akiec,Actinic Keratoses,3,histo,60.0,male,scalp,./data/wound/ham100\ISIC_0027668.jpg
+ISIC_0026687,HAM_0002689,bcc,Basal Cell Carcinoma,2,histo,60.0,male,lower extremity,./data/wound/ham100\ISIC_0026687.jpg
+ISIC_0024909,HAM_0002757,bkl,Benign Keratosis,4,consensus,85.0,female,face,./data/wound/ham100\ISIC_0024909.jpg
+ISIC_0026865,HAM_0005509,bcc,Basal Cell Carcinoma,2,histo,70.0,female,upper extremity,./data/wound/ham100\ISIC_0026865.jpg
+ISIC_0027745,HAM_0000902,df,Dermatofibroma,5,consensus,50.0,female,lower extremity,./data/wound/ham100\ISIC_0027745.jpg
+ISIC_0027522,HAM_0007113,vasc,Vascular Lesions,6,consensus,55.0,male,abdomen,./data/wound/ham100\ISIC_0027522.jpg
+ISIC_0028680,HAM_0007150,vasc,Vascular Lesions,6,consensus,45.0,female,trunk,./data/wound/ham100\ISIC_0028680.jpg
+ISIC_0026992,HAM_0003146,akiec,Actinic Keratoses,3,histo,85.0,male,upper extremity,./data/wound/ham100\ISIC_0026992.jpg
+ISIC_0026848,HAM_0007308,akiec,Actinic Keratoses,3,histo,55.0,male,face,./data/wound/ham100\ISIC_0026848.jpg
+ISIC_0026798,HAM_0005536,bcc,Basal Cell Carcinoma,2,histo,45.0,male,lower extremity,./data/wound/ham100\ISIC_0026798.jpg
+ISIC_0026138,HAM_0005027,akiec,Actinic Keratoses,3,histo,85.0,female,back,./data/wound/ham100\ISIC_0026138.jpg
+ISIC_0024965,HAM_0000733,nv,Melanocytic Nevi,1,follow_up,60.0,male,genital,./data/wound/ham100\ISIC_0024965.jpg
+ISIC_0024624,HAM_0000210,mel,Melanoma,0,histo,75.0,female,face,./data/wound/ham100\ISIC_0024624.jpg
+ISIC_0027620,HAM_0002534,mel,Melanoma,0,histo,80.0,male,lower extremity,./data/wound/ham100\ISIC_0027620.jpg
+ISIC_0027371,HAM_0005981,bcc,Basal Cell Carcinoma,2,histo,65.0,male,face,./data/wound/ham100\ISIC_0027371.jpg
+ISIC_0029098,HAM_0000333,nv,Melanocytic Nevi,1,follow_up,40.0,male,hand,./data/wound/ham100\ISIC_0029098.jpg
+ISIC_0027175,HAM_0000655,bcc,Basal Cell Carcinoma,2,histo,70.0,female,neck,./data/wound/ham100\ISIC_0027175.jpg
+ISIC_0028225,HAM_0001349,mel,Melanoma,0,histo,70.0,female,lower extremity,./data/wound/ham100\ISIC_0028225.jpg
+ISIC_0027303,HAM_0000490,akiec,Actinic Keratoses,3,histo,85.0,male,lower extremity,./data/wound/ham100\ISIC_0027303.jpg
+ISIC_0025780,HAM_0006587,akiec,Actinic Keratoses,3,histo,70.0,male,face,./data/wound/ham100\ISIC_0025780.jpg
+ISIC_0027903,HAM_0006156,vasc,Vascular Lesions,6,histo,45.0,female,lower extremity,./data/wound/ham100\ISIC_0027903.jpg
+ISIC_0028371,HAM_0007464,nv,Melanocytic Nevi,1,histo,50.0,male,back,./data/wound/ham100\ISIC_0028371.jpg
+ISIC_0026716,HAM_0000504,bcc,Basal Cell Carcinoma,2,histo,45.0,male,back,./data/wound/ham100\ISIC_0026716.jpg
+ISIC_0026697,HAM_0004364,mel,Melanoma,0,histo,75.0,male,face,./data/wound/ham100\ISIC_0026697.jpg
+ISIC_0026327,HAM_0002012,akiec,Actinic Keratoses,3,histo,55.0,female,upper extremity,./data/wound/ham100\ISIC_0026327.jpg
+ISIC_0025433,HAM_0005410,bcc,Basal Cell Carcinoma,2,histo,50.0,male,lower extremity,./data/wound/ham100\ISIC_0025433.jpg
+ISIC_0027093,HAM_0002959,bcc,Basal Cell Carcinoma,2,histo,65.0,female,face,./data/wound/ham100\ISIC_0027093.jpg
+ISIC_0026626,HAM_0005020,akiec,Actinic Keratoses,3,histo,65.0,female,face,./data/wound/ham100\ISIC_0026626.jpg
+ISIC_0027776,HAM_0003622,mel,Melanoma,0,histo,70.0,female,face,./data/wound/ham100\ISIC_0027776.jpg
+ISIC_0024770,HAM_0000106,bkl,Benign Keratosis,4,consensus,50.0,male,face,./data/wound/ham100\ISIC_0024770.jpg
+ISIC_0028254,HAM_0005935,bkl,Benign Keratosis,4,histo,70.0,female,chest,./data/wound/ham100\ISIC_0028254.jpg
+ISIC_0024522,HAM_0005650,akiec,Actinic Keratoses,3,histo,65.0,male,lower extremity,./data/wound/ham100\ISIC_0024522.jpg
+ISIC_0025097,HAM_0000775,mel,Melanoma,0,histo,55.0,male,chest,./data/wound/ham100\ISIC_0025097.jpg
+ISIC_0028175,HAM_0000958,nv,Melanocytic Nevi,1,follow_up,45.0,male,lower extremity,./data/wound/ham100\ISIC_0028175.jpg
+ISIC_0026163,HAM_0003771,vasc,Vascular Lesions,6,histo,50.0,female,hand,./data/wound/ham100\ISIC_0026163.jpg
+ISIC_0026872,HAM_0006746,akiec,Actinic Keratoses,3,histo,85.0,male,lower extremity,./data/wound/ham100\ISIC_0026872.jpg
+ISIC_0027146,HAM_0007009,bcc,Basal Cell Carcinoma,2,histo,50.0,male,back,./data/wound/ham100\ISIC_0027146.jpg
+ISIC_0026568,HAM_0003740,nv,Melanocytic Nevi,1,follow_up,55.0,male,trunk,./data/wound/ham100\ISIC_0026568.jpg
+ISIC_0024418,HAM_0003380,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0024418.jpg
+ISIC_0025554,HAM_0000907,bkl,Benign Keratosis,4,histo,75.0,male,ear,./data/wound/ham100\ISIC_0025554.jpg
+ISIC_0027629,HAM_0002427,bcc,Basal Cell Carcinoma,2,histo,85.0,male,back,./data/wound/ham100\ISIC_0027629.jpg
+ISIC_0027955,HAM_0001099,nv,Melanocytic Nevi,1,follow_up,50.0,male,trunk,./data/wound/ham100\ISIC_0027955.jpg
+ISIC_0026063,HAM_0003139,nv,Melanocytic Nevi,1,follow_up,55.0,male,trunk,./data/wound/ham100\ISIC_0026063.jpg
+ISIC_0026045,HAM_0005909,mel,Melanoma,0,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0026045.jpg
+ISIC_0026562,HAM_0000429,nv,Melanocytic Nevi,1,follow_up,45.0,female,lower extremity,./data/wound/ham100\ISIC_0026562.jpg
+ISIC_0028240,HAM_0001635,nv,Melanocytic Nevi,1,follow_up,80.0,male,lower extremity,./data/wound/ham100\ISIC_0028240.jpg
+ISIC_0024904,HAM_0002914,vasc,Vascular Lesions,6,histo,75.0,male,upper extremity,./data/wound/ham100\ISIC_0024904.jpg
+ISIC_0027260,HAM_0002391,mel,Melanoma,0,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0027260.jpg
+ISIC_0027819,HAM_0004827,bcc,Basal Cell Carcinoma,2,histo,50.0,female,back,./data/wound/ham100\ISIC_0027819.jpg
+ISIC_0027608,HAM_0005610,bkl,Benign Keratosis,4,confocal,65.0,female,face,./data/wound/ham100\ISIC_0027608.jpg
+ISIC_0026853,HAM_0002194,mel,Melanoma,0,histo,65.0,male,back,./data/wound/ham100\ISIC_0026853.jpg
+ISIC_0025292,HAM_0004630,bkl,Benign Keratosis,4,histo,85.0,male,face,./data/wound/ham100\ISIC_0025292.jpg
+ISIC_0028258,HAM_0002757,bkl,Benign Keratosis,4,consensus,85.0,female,face,./data/wound/ham100\ISIC_0028258.jpg
+ISIC_0024579,HAM_0000005,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0024579.jpg
+ISIC_0028653,HAM_0005837,bcc,Basal Cell Carcinoma,2,histo,50.0,female,chest,./data/wound/ham100\ISIC_0028653.jpg
+ISIC_0025000,HAM_0001643,nv,Melanocytic Nevi,1,histo,45.0,female,foot,./data/wound/ham100\ISIC_0025000.jpg
+ISIC_0029066,HAM_0004160,nv,Melanocytic Nevi,1,follow_up,35.0,male,trunk,./data/wound/ham100\ISIC_0029066.jpg
+ISIC_0029278,HAM_0002224,bcc,Basal Cell Carcinoma,2,histo,60.0,male,back,./data/wound/ham100\ISIC_0029278.jpg
+ISIC_0027529,HAM_0004568,akiec,Actinic Keratoses,3,histo,50.0,male,upper extremity,./data/wound/ham100\ISIC_0027529.jpg
+ISIC_0027066,HAM_0000273,nv,Melanocytic Nevi,1,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0027066.jpg
+ISIC_0026789,HAM_0003110,df,Dermatofibroma,5,histo,65.0,male,lower extremity,./data/wound/ham100\ISIC_0026789.jpg
+ISIC_0025266,HAM_0004300,bcc,Basal Cell Carcinoma,2,histo,65.0,female,upper extremity,./data/wound/ham100\ISIC_0025266.jpg
+ISIC_0025621,HAM_0006439,nv,Melanocytic Nevi,1,histo,30.0,female,neck,./data/wound/ham100\ISIC_0025621.jpg
+ISIC_0024636,HAM_0001987,nv,Melanocytic Nevi,1,follow_up,45.0,male,abdomen,./data/wound/ham100\ISIC_0024636.jpg
+ISIC_0027616,HAM_0007620,mel,Melanoma,0,histo,55.0,female,back,./data/wound/ham100\ISIC_0027616.jpg
+ISIC_0027400,HAM_0002062,nv,Melanocytic Nevi,1,follow_up,45.0,female,trunk,./data/wound/ham100\ISIC_0027400.jpg
+ISIC_0026118,HAM_0007627,bcc,Basal Cell Carcinoma,2,histo,80.0,male,chest,./data/wound/ham100\ISIC_0026118.jpg
+ISIC_0028822,HAM_0005126,bkl,Benign Keratosis,4,confocal,65.0,male,neck,./data/wound/ham100\ISIC_0028822.jpg
+ISIC_0026500,HAM_0002834,mel,Melanoma,0,histo,75.0,female,back,./data/wound/ham100\ISIC_0026500.jpg
+ISIC_0026870,HAM_0003587,mel,Melanoma,0,histo,75.0,female,back,./data/wound/ham100\ISIC_0026870.jpg
+ISIC_0025670,HAM_0002332,nv,Melanocytic Nevi,1,consensus,0.0,male,foot,./data/wound/ham100\ISIC_0025670.jpg
+ISIC_0026959,HAM_0003426,bkl,Benign Keratosis,4,consensus,75.0,male,lower extremity,./data/wound/ham100\ISIC_0026959.jpg
+ISIC_0025800,HAM_0004021,mel,Melanoma,0,histo,65.0,male,back,./data/wound/ham100\ISIC_0025800.jpg
+ISIC_0026475,HAM_0006965,mel,Melanoma,0,histo,40.0,female,back,./data/wound/ham100\ISIC_0026475.jpg
+ISIC_0028687,HAM_0003444,bcc,Basal Cell Carcinoma,2,histo,80.0,female,lower extremity,./data/wound/ham100\ISIC_0028687.jpg
+ISIC_0024743,HAM_0004495,bcc,Basal Cell Carcinoma,2,histo,65.0,female,lower extremity,./data/wound/ham100\ISIC_0024743.jpg
+ISIC_0025154,HAM_0001177,df,Dermatofibroma,5,histo,55.0,male,upper extremity,./data/wound/ham100\ISIC_0025154.jpg
+ISIC_0024315,HAM_0007538,mel,Melanoma,0,histo,55.0,male,trunk,./data/wound/ham100\ISIC_0024315.jpg
+ISIC_0024571,HAM_0006699,mel,Melanoma,0,histo,65.0,male,face,./data/wound/ham100\ISIC_0024571.jpg
+ISIC_0028326,HAM_0002471,mel,Melanoma,0,histo,40.0,female,lower extremity,./data/wound/ham100\ISIC_0028326.jpg
+ISIC_0025718,HAM_0001884,bcc,Basal Cell Carcinoma,2,histo,70.0,male,back,./data/wound/ham100\ISIC_0025718.jpg
+ISIC_0028479,HAM_0002821,bkl,Benign Keratosis,4,consensus,75.0,female,face,./data/wound/ham100\ISIC_0028479.jpg
+ISIC_0026439,HAM_0000009,bcc,Basal Cell Carcinoma,2,histo,35.0,male,back,./data/wound/ham100\ISIC_0026439.jpg
+ISIC_0025405,HAM_0007279,nv,Melanocytic Nevi,1,follow_up,50.0,female,back,./data/wound/ham100\ISIC_0025405.jpg
+ISIC_0026952,HAM_0002167,bcc,Basal Cell Carcinoma,2,histo,55.0,male,back,./data/wound/ham100\ISIC_0026952.jpg
+ISIC_0025719,HAM_0000833,bkl,Benign Keratosis,4,histo,40.0,male,face,./data/wound/ham100\ISIC_0025719.jpg
+ISIC_0026377,HAM_0001019,nv,Melanocytic Nevi,1,follow_up,75.0,female,upper extremity,./data/wound/ham100\ISIC_0026377.jpg
+ISIC_0025249,HAM_0002639,vasc,Vascular Lesions,6,consensus,30.0,female,lower extremity,./data/wound/ham100\ISIC_0025249.jpg
+ISIC_0024582,HAM_0006727,bcc,Basal Cell Carcinoma,2,histo,75.0,male,back,./data/wound/ham100\ISIC_0024582.jpg
+ISIC_0028140,HAM_0002814,nv,Melanocytic Nevi,1,follow_up,50.0,male,lower extremity,./data/wound/ham100\ISIC_0028140.jpg
+ISIC_0027234,HAM_0005681,mel,Melanoma,0,histo,65.0,male,upper extremity,./data/wound/ham100\ISIC_0027234.jpg
+ISIC_0027621,HAM_0003595,nv,Melanocytic Nevi,1,follow_up,40.0,female,trunk,./data/wound/ham100\ISIC_0027621.jpg
+ISIC_0025940,HAM_0001503,bcc,Basal Cell Carcinoma,2,histo,55.0,male,face,./data/wound/ham100\ISIC_0025940.jpg
+ISIC_0025693,HAM_0002879,bkl,Benign Keratosis,4,histo,80.0,male,scalp,./data/wound/ham100\ISIC_0025693.jpg
+ISIC_0028106,HAM_0007428,bcc,Basal Cell Carcinoma,2,histo,75.0,female,face,./data/wound/ham100\ISIC_0028106.jpg
+ISIC_0026493,HAM_0000259,bkl,Benign Keratosis,4,histo,60.0,male,back,./data/wound/ham100\ISIC_0026493.jpg
+ISIC_0026160,HAM_0001639,nv,Melanocytic Nevi,1,follow_up,55.0,female,trunk,./data/wound/ham100\ISIC_0026160.jpg
+ISIC_0026556,HAM_0002005,bkl,Benign Keratosis,4,consensus,70.0,female,back,./data/wound/ham100\ISIC_0026556.jpg
+ISIC_0024795,HAM_0004420,bcc,Basal Cell Carcinoma,2,histo,55.0,male,back,./data/wound/ham100\ISIC_0024795.jpg
+ISIC_0027194,HAM_0004224,bkl,Benign Keratosis,4,confocal,80.0,male,face,./data/wound/ham100\ISIC_0027194.jpg
+ISIC_0025520,HAM_0005600,mel,Melanoma,0,histo,65.0,male,back,./data/wound/ham100\ISIC_0025520.jpg
+ISIC_0028649,HAM_0003754,nv,Melanocytic Nevi,1,histo,60.0,male,foot,./data/wound/ham100\ISIC_0028649.jpg
+ISIC_0024748,HAM_0003420,bkl,Benign Keratosis,4,histo,45.0,male,abdomen,./data/wound/ham100\ISIC_0024748.jpg
+ISIC_0025605,HAM_0007047,akiec,Actinic Keratoses,3,histo,60.0,female,lower extremity,./data/wound/ham100\ISIC_0025605.jpg
+ISIC_0026153,HAM_0002957,bkl,Benign Keratosis,4,histo,70.0,male,back,./data/wound/ham100\ISIC_0026153.jpg
+ISIC_0027702,HAM_0006004,mel,Melanoma,0,histo,70.0,female,back,./data/wound/ham100\ISIC_0027702.jpg
+ISIC_0025987,HAM_0002824,mel,Melanoma,0,histo,25.0,female,lower extremity,./data/wound/ham100\ISIC_0025987.jpg
+ISIC_0024330,HAM_0006188,df,Dermatofibroma,5,consensus,40.0,male,lower extremity,./data/wound/ham100\ISIC_0024330.jpg
+ISIC_0027184,HAM_0007349,akiec,Actinic Keratoses,3,histo,60.0,male,back,./data/wound/ham100\ISIC_0027184.jpg
+ISIC_0024573,HAM_0005804,bcc,Basal Cell Carcinoma,2,histo,85.0,male,face,./data/wound/ham100\ISIC_0024573.jpg
+ISIC_0025980,HAM_0005529,df,Dermatofibroma,5,consensus,55.0,female,lower extremity,./data/wound/ham100\ISIC_0025980.jpg
+ISIC_0027920,HAM_0001390,bcc,Basal Cell Carcinoma,2,histo,75.0,male,face,./data/wound/ham100\ISIC_0027920.jpg
+ISIC_0027872,HAM_0004784,mel,Melanoma,0,histo,55.0,female,foot,./data/wound/ham100\ISIC_0027872.jpg
+ISIC_0024787,HAM_0005379,bcc,Basal Cell Carcinoma,2,histo,45.0,male,upper extremity,./data/wound/ham100\ISIC_0024787.jpg
+ISIC_0025564,HAM_0004161,bcc,Basal Cell Carcinoma,2,histo,50.0,male,back,./data/wound/ham100\ISIC_0025564.jpg
+ISIC_0026092,HAM_0002914,vasc,Vascular Lesions,6,histo,75.0,male,upper extremity,./data/wound/ham100\ISIC_0026092.jpg
+ISIC_0026897,HAM_0002772,mel,Melanoma,0,histo,75.0,male,back,./data/wound/ham100\ISIC_0026897.jpg
+ISIC_0024706,HAM_0001038,vasc,Vascular Lesions,6,consensus,50.0,male,trunk,./data/wound/ham100\ISIC_0024706.jpg
+ISIC_0026760,HAM_0001884,bcc,Basal Cell Carcinoma,2,histo,70.0,male,back,./data/wound/ham100\ISIC_0026760.jpg
+ISIC_0027983,HAM_0003839,vasc,Vascular Lesions,6,histo,75.0,male,abdomen,./data/wound/ham100\ISIC_0027983.jpg
+ISIC_0025031,HAM_0002934,bcc,Basal Cell Carcinoma,2,histo,60.0,male,abdomen,./data/wound/ham100\ISIC_0025031.jpg
+ISIC_0024895,HAM_0004797,nv,Melanocytic Nevi,1,follow_up,50.0,female,back,./data/wound/ham100\ISIC_0024895.jpg
+ISIC_0028122,HAM_0004621,bcc,Basal Cell Carcinoma,2,histo,70.0,female,back,./data/wound/ham100\ISIC_0028122.jpg
+ISIC_0027058,HAM_0005998,bcc,Basal Cell Carcinoma,2,histo,75.0,male,back,./data/wound/ham100\ISIC_0027058.jpg
+ISIC_0026360,HAM_0003990,mel,Melanoma,0,histo,60.0,male,back,./data/wound/ham100\ISIC_0026360.jpg
+ISIC_0028613,HAM_0004080,nv,Melanocytic Nevi,1,follow_up,35.0,male,lower extremity,./data/wound/ham100\ISIC_0028613.jpg
+ISIC_0029233,HAM_0003757,bkl,Benign Keratosis,4,consensus,75.0,female,abdomen,./data/wound/ham100\ISIC_0029233.jpg
+ISIC_0028084,HAM_0004940,bcc,Basal Cell Carcinoma,2,histo,80.0,male,back,./data/wound/ham100\ISIC_0028084.jpg
+ISIC_0028219,HAM_0000233,mel,Melanoma,0,histo,45.0,male,upper extremity,./data/wound/ham100\ISIC_0028219.jpg
+ISIC_0024323,HAM_0002493,mel,Melanoma,0,histo,50.0,male,lower extremity,./data/wound/ham100\ISIC_0024323.jpg
+ISIC_0027900,HAM_0000563,mel,Melanoma,0,histo,40.0,female,lower extremity,./data/wound/ham100\ISIC_0027900.jpg
+ISIC_0028165,HAM_0001878,bkl,Benign Keratosis,4,histo,60.0,female,chest,./data/wound/ham100\ISIC_0028165.jpg
+ISIC_0025830,HAM_0007232,bkl,Benign Keratosis,4,histo,80.0,male,back,./data/wound/ham100\ISIC_0025830.jpg
+ISIC_0024504,HAM_0000189,bcc,Basal Cell Carcinoma,2,histo,85.0,female,scalp,./data/wound/ham100\ISIC_0024504.jpg
+ISIC_0024383,HAM_0003668,bkl,Benign Keratosis,4,consensus,70.0,female,trunk,./data/wound/ham100\ISIC_0024383.jpg
+ISIC_0028121,HAM_0004389,bkl,Benign Keratosis,4,histo,65.0,female,chest,./data/wound/ham100\ISIC_0028121.jpg
+ISIC_0024654,HAM_0005705,akiec,Actinic Keratoses,3,histo,75.0,female,lower extremity,./data/wound/ham100\ISIC_0024654.jpg
+ISIC_0026638,HAM_0005929,nv,Melanocytic Nevi,1,follow_up,50.0,female,lower extremity,./data/wound/ham100\ISIC_0026638.jpg
+ISIC_0025811,HAM_0005255,akiec,Actinic Keratoses,3,histo,55.0,male,upper extremity,./data/wound/ham100\ISIC_0025811.jpg
+ISIC_0026038,HAM_0000724,nv,Melanocytic Nevi,1,follow_up,65.0,female,back,./data/wound/ham100\ISIC_0026038.jpg
+ISIC_0026794,HAM_0000566,bkl,Benign Keratosis,4,histo,60.0,female,face,./data/wound/ham100\ISIC_0026794.jpg
+ISIC_0027618,HAM_0006518,nv,Melanocytic Nevi,1,follow_up,35.0,male,back,./data/wound/ham100\ISIC_0027618.jpg
+ISIC_0027675,HAM_0004621,bcc,Basal Cell Carcinoma,2,histo,70.0,female,back,./data/wound/ham100\ISIC_0027675.jpg
+ISIC_0029062,HAM_0003076,bkl,Benign Keratosis,4,histo,65.0,female,face,./data/wound/ham100\ISIC_0029062.jpg
+ISIC_0025708,HAM_0006593,mel,Melanoma,0,histo,30.0,female,back,./data/wound/ham100\ISIC_0025708.jpg
+ISIC_0025417,HAM_0002577,bcc,Basal Cell Carcinoma,2,histo,70.0,male,upper extremity,./data/wound/ham100\ISIC_0025417.jpg
+ISIC_0024855,HAM_0003627,nv,Melanocytic Nevi,1,histo,30.0,female,back,./data/wound/ham100\ISIC_0024855.jpg
+ISIC_0024707,HAM_0005448,akiec,Actinic Keratoses,3,histo,60.0,male,face,./data/wound/ham100\ISIC_0024707.jpg
+ISIC_0024423,HAM_0006485,nv,Melanocytic Nevi,1,follow_up,40.0,male,trunk,./data/wound/ham100\ISIC_0024423.jpg
+ISIC_0027563,HAM_0002788,vasc,Vascular Lesions,6,consensus,70.0,male,lower extremity,./data/wound/ham100\ISIC_0027563.jpg
+ISIC_0025698,HAM_0002654,nv,Melanocytic Nevi,1,follow_up,40.0,female,trunk,./data/wound/ham100\ISIC_0025698.jpg
+ISIC_0025137,HAM_0004152,nv,Melanocytic Nevi,1,follow_up,50.0,female,abdomen,./data/wound/ham100\ISIC_0025137.jpg
+ISIC_0025963,HAM_0004642,mel,Melanoma,0,histo,50.0,female,upper extremity,./data/wound/ham100\ISIC_0025963.jpg
+ISIC_0024635,HAM_0003410,bkl,Benign Keratosis,4,histo,60.0,female,face,./data/wound/ham100\ISIC_0024635.jpg
+ISIC_0027860,HAM_0004900,nv,Melanocytic Nevi,1,follow_up,35.0,male,abdomen,./data/wound/ham100\ISIC_0027860.jpg

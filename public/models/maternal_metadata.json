@@ -1,0 +1,71 @@
+{
+  "pillar": "maternal",
+  "model_type": "GradientBoostingClassifier",
+  "n_features": 14,
+  "feature_names": [
+    "age",
+    "parity",
+    "gravida",
+    "multiple_gestation",
+    "prior_pph",
+    "prior_caesarean",
+    "hemoglobin",
+    "bp_systolic",
+    "bp_diastolic",
+    "heart_rate",
+    "temperature",
+    "spo2",
+    "uterine_tone",
+    "bleeding_severity"
+  ],
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "accuracy": 0.8875,
+  "auc_roc": 0.9726,
+  "cv_accuracy_mean": 0.8879,
+  "cv_accuracy_std": 0.0172,
+  "training_samples": 4800,
+  "test_samples": 1200,
+  "top_features": [
+    {
+      "feature": "bleeding_severity",
+      "importance": 0.3234
+    },
+    {
+      "feature": "uterine_tone",
+      "importance": 0.1795
+    },
+    {
+      "feature": "hemoglobin",
+      "importance": 0.1584
+    },
+    {
+      "feature": "prior_pph",
+      "importance": 0.0664
+    },
+    {
+      "feature": "bp_systolic",
+      "importance": 0.0584
+    },
+    {
+      "feature": "bp_diastolic",
+      "importance": 0.0401
+    },
+    {
+      "feature": "age",
+      "importance": 0.0345
+    },
+    {
+      "feature": "heart_rate",
+      "importance": 0.0298
+    }
+  ],
+  "class_distribution": {
+    "0": 1934,
+    "1": 3014,
+    "2": 1052
+  }
+}

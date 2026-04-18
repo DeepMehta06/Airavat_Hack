@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0e6a47" />
+    <meta name="description" content="ArogyaSahayak healthcare decision support platform" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ArogyaSahayak" />
+    <meta name="msapplication-TileColor" content="#0e6a47" />
+
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/arogyasahayak-logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/arogyasahayak-logo.svg" />
+
+    <title>ASHAKiran</title>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="module" src="/client/App.tsx"></script>
+
+    <script>
+      const isLocalDev =
+        location.hostname === "localhost" ||
+        location.hostname === "127.0.0.1" ||
+        location.hostname === "::1";
+
+      // Register Service Worker for offline functionality outside local dev.
+      // In dev it can keep stale auth/API code alive and interfere with login.
+      if ("serviceWorker" in navigator && !isLocalDev) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then((registration) => {
+              console.log("Service Worker registered successfully:", registration);
+
+              // Check for updates periodically
+              setInterval(() => {
+                registration.update();
+              }, 60000); // Check every minute
+            })
+            .catch((error) => {
+              console.error("Service Worker registration failed:", error);
+            });
+
+          // Handle service worker updates
+          navigator.serviceWorker.addEventListener("controllerchange", () => {
+            console.log("Service Worker controller changed");
+            // Optionally show update notification to user
+          });
+        });
+
+        // Detect new service worker and prompt user
+        navigator.serviceWorker.addEventListener("message", (event) => {
+          if (event.data && event.data.type === "NEW_VERSION_AVAILABLE") {
+            console.log("New version available");
+            // Could show a toast notification here
+          }
+        });
+      } else if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.getRegistrations().then((registrations) => {
+          registrations.forEach((registration) => registration.unregister());
+        });
+      }
+
+      // Enable Web Share API if available
+      if (navigator.share && "share" in navigator) {
+        console.log("Web Share API available");
+      }
+
+      // Request persistent storage
+      if (navigator.storage && navigator.storage.persist) {
+        navigator.storage
+          .persist()
+          .then((persistent) => {
+            console.log("Persistent storage enabled:", persistent);
+          });
+      }
+    </script>
+  </body>
+</html>

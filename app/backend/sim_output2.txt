@@ -1,0 +1,32 @@
+﻿============================================================
+PILLAR 8 ù CLINICAL SAFETY CONTROLLER
+Processing P4 (Diabetic Foot Ulcer) Output...
+============================================================
+
+[>] RAW P4 INPUT SUMMARY
+   Grade:        0 (0 = no ulcer)
+   P4 Risk:      LOW
+   P4 Reasoning: No visible ulcer detected.
+   P4 Confidence:64.1%
+
+[P8] PILLAR 8 SAFETY ANALYSIS
+   Display State:     NORMAL
+   Conflict Level:    none
+   Final Decision:    VERIFY
+   Calibrated Conf:   36.0%
+
+[==] CONFIDENCE BREAKDOWN
+   data_completeness      [####################]  100%
+   image_quality          [####################]  100%
+   signal_strength        [##############......]  70%
+   data_recency           [################....]  80%
+
+[CHW] PLAIN-LANGUAGE EXPLANATION
+   Explanation : The system predicts low risk mainly due to: .
+   Uncertainty : Uncertainty exists if symptoms were misidentified.
+   Action      : Action: VERIFY.
+
+============================================================
+Pillar 9 would log this interaction to local SQLite
+CHW accept/override would adjust heuristics over time
+============================================================

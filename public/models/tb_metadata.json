@@ -1,0 +1,74 @@
+{
+  "pillar": "tb",
+  "model_type": "GradientBoostingClassifier",
+  "n_features": 17,
+  "feature_names": [
+    "age",
+    "sex",
+    "bmi",
+    "prior_tb",
+    "hiv_positive",
+    "alcohol_use",
+    "diabetes",
+    "smoking",
+    "treatment_weeks",
+    "adherence_percent",
+    "missed_doses_last_month",
+    "sputum_positive_2m",
+    "cavitation_on_xray",
+    "drug_resistance",
+    "income_level",
+    "distance_to_dot_km",
+    "symptoms_count"
+  ],
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "accuracy": 0.8925,
+  "auc_roc": 0.9728,
+  "cv_accuracy_mean": 0.8838,
+  "cv_accuracy_std": 0.0092,
+  "training_samples": 4800,
+  "test_samples": 1200,
+  "top_features": [
+    {
+      "feature": "adherence_percent",
+      "importance": 0.2466
+    },
+    {
+      "feature": "missed_doses_last_month",
+      "importance": 0.1689
+    },
+    {
+      "feature": "treatment_weeks",
+      "importance": 0.1054
+    },
+    {
+      "feature": "drug_resistance",
+      "importance": 0.0926
+    },
+    {
+      "feature": "sputum_positive_2m",
+      "importance": 0.075
+    },
+    {
+      "feature": "alcohol_use",
+      "importance": 0.0612
+    },
+    {
+      "feature": "bmi",
+      "importance": 0.0529
+    },
+    {
+      "feature": "prior_tb",
+      "importance": 0.0359
+    }
+  ],
+  "class_distribution": {
+    "0": 724,
+    "1": 2896,
+    "2": 2380
+  }
+}

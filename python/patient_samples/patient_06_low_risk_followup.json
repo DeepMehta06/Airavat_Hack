@@ -1,0 +1,44 @@
+{
+  "patient_id": "P-006",
+  "age": 24,
+  "gender": "female",
+  "pregnant": false,
+  "symptoms": [
+    "mild headache",
+    "fatigue"
+  ],
+  "duration": "1 day",
+  "vitals": {
+    "bloodPressure": "112/74",
+    "temperature": 98.4,
+    "heartRate": 76,
+    "oxygenSaturation": 99,
+    "weight": 52
+  },
+  "danger_signs": {
+    "bleeding": false,
+    "fever": false,
+    "cough_2weeks": false,
+    "breathlessness": false,
+    "wound_infection": false,
+    "vomiting": false,
+    "dizziness": false
+  },
+  "medical_history": {
+    "diabetes": false,
+    "blood_pressure": false,
+    "tb": false,
+    "recent_surgery": false
+  },
+  "lifestyle": {
+    "smoking": false,
+    "alcohol": false,
+    "pesticide_exposure": false,
+    "cooking_fuel": "LPG"
+  },
+  "accessibility": {
+    "condition_worsening": false,
+    "can_visit_hospital": true
+  },
+  "notes": "Routine follow-up case with no major danger signs."
+}
